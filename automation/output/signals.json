@@ -1,1 +1,130 @@
-[]
+[
+  {
+    "title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+    "url": "https://www.v2ex.com/t/1261947#reply93",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 2,
+    "summary": "13年经验开发者空窗一年半后，医疗全栈岗试用薪资仅6K，并咨询如何包装独立AI产品经历。",
+    "tags": [
+      "开发求职",
+      "薪资压价",
+      "职业空窗",
+      "独立开发",
+      "AI应用"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "仅为个人求职遭遇，虽能反映资深开发者因职业空窗被压价及独立 AI 应用缺少业务背书的求职困境，但样本单一且与 AI 产品经理招聘无直接关联。",
+    "fingerprint": "054ced22b6e9e7a2"
+  },
+  {
+    "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
+    "url": "https://www.v2ex.com/t/1261828#reply117",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 2,
+    "summary": "一名有前端及机器学习学习经历的求职者称一年空窗导致求职困难，并提议失业者组队开发项目，但尚无明确产品或市场验证。",
+    "tags": [
+      "AI求职",
+      "个人失业经历",
+      "组队创业设想"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "仅反映一名具备机器学习基础但偏前端的求职者失业后求职遇冷的个人经历，缺少招聘数据或行业普遍性证据。",
+    "fingerprint": "b68a6ed1a647a81a"
+  },
+  {
+    "title": "[广州 12.6 岗位更新] SHEIN 内推：测试/IT 采购/AI 后台/ Java /AI 安全/数据，20-60K/月",
+    "url": "https://www.v2ex.com/t/1262523#reply0",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 4,
+    "summary": "SHEIN更新8个技术岗，AI Infra、AI安全等月薪最高60K，覆盖广州、南京、深圳。",
+    "tags": [
+      "SHEIN",
+      "AI招聘",
+      "AI Infra",
+      "AI安全",
+      "广州"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "SHEIN近期更新广州及多地AI相关技术岗位，薪资和经验要求明确，可反映电商平台对AI基础设施、安全与数据人才的需求，但岗位偏技术研发而非产品经理。",
+    "fingerprint": "7037c50d64b40a58"
+  },
+  {
+    "title": "##[长沙招聘] 帮朋友公司招聘一名资深音频算法专家",
+    "url": "https://www.v2ex.com/t/1262493#reply3",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "长沙公司招聘资深音频算法专家，月薪6至8万、年终15个月，负责阵列语音前端、深度降噪及AEC等嵌入式算法落地。",
+    "tags": [
+      "音频算法",
+      "长沙招聘",
+      "语音降噪",
+      "嵌入式AI"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "提供了长沙资深音频算法岗位的薪资与算法落地需求，属于明确的AI招聘信号，但与AI产品经理求职方向关联较弱。",
+    "fingerprint": "cafdc868862894c4"
+  },
+  {
+    "title": "公司提供的 AI 订阅成本管理归属什么部门？",
+    "url": "https://www.v2ex.com/t/1262456#reply6",
+    "signal_type_hint": "job_signal",
+    "signal_type": "industry_trend",
+    "signal_strength": 3,
+    "summary": "企业 AI 订阅可由运维、会计或 HR 负责；Agent 已能执行 CI/CD、故障排查和工单生成，运维边界可能扩大。",
+    "tags": [
+      "企业AI采购",
+      "AI运维",
+      "Agent",
+      "组织管理"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "讨论企业内 AI 订阅的部门归属及 Agent 自动化运维趋势，对 AI 产品岗位定位和企业 AI 治理有参考价值，但缺少明确数据与招聘需求。",
+    "fingerprint": "f6ddba17d25b808b"
+  },
+  {
+    "title": "[远程/兼职] 招代码评测合作者，能读仓库、会做 Code Review；按项目周结，时间自由",
+    "url": "https://www.v2ex.com/t/1262177#reply7",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "AI 训练数据项目长期招募代码评测合作者，按题计价 300-1000 元并周结，提供模型 Token 与培训支持。",
+    "tags": [
+      "AI训练数据",
+      "代码评测",
+      "远程兼职",
+      "模型评估"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "直接反映 AI 训练数据领域对代码评测与模型评估合作者的远程兼职需求，但岗位偏执行型评测，并非 AI 产品经理岗位。",
+    "fingerprint": "34dc687e836ed970"
+  },
+  {
+    "title": "招聘： AI Lab（C++），C++ 交易系统专家，C++ 低延迟交易系统工程师，做市系统后端工程师 – Golang 职位字节/阿里/腾讯等头部互联网大厂皆可（交易 / 对冲 / 撮合引擎）",
+    "url": "https://www.v2ex.com/t/1262556#reply1",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "头部互联网大厂招聘AI Lab C++工程师及交易系统专家，反映AI基础设施与高性能后端人才需求。",
+    "tags": [
+      "AI招聘",
+      "C++",
+      "大厂",
+      "交易系统",
+      "后端工程"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-07",
+    "reason": "包含字节、阿里、腾讯等大厂的AI基础设施及交易系统岗位，但以C++后端工程为主，与AI产品经理方向仅间接相关。",
+    "fingerprint": "51099d89bd14a9c2"
+  }
+]
