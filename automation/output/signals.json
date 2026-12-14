@@ -1,1 +1,151 @@
-[]
+[
+  {
+    "title": "探讨一下当前就业情况",
+    "url": "https://www.v2ex.com/t/1264561#reply43",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 2,
+    "summary": "27届AI专业学生拥有10个月实习经历，但秋招仅获本地小公司转正实习，担忧软件行业岗位与薪资下行。",
+    "tags": [
+      "秋招",
+      "人工智能专业",
+      "实习转正",
+      "就业行情"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "仅反映一名人工智能专业求职者秋招困难，缺少岗位数量、薪资和同比数据，属于弱经验信号。",
+    "fingerprint": "8e70a6276d352caa"
+  },
+  {
+    "title": "[内推]20261214 渣打银行 广州 & 天津 | 63 个在招岗位",
+    "url": "https://www.v2ex.com/t/1264449#reply2",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "渣打银行广州29岗、天津34岗，偏社招，要求5年以上经验及较高英文能力，提供内推，部分岗位支持每周2至3天居家办公。",
+    "tags": [
+      "渣打银行",
+      "社招",
+      "内推",
+      "广州",
+      "天津",
+      "金融科技"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "渣打银行在广深同时开放63个社招岗位，提供了招聘规模、职级、经验门槛及办公待遇等求职信息，但岗位覆盖较广且摘要未显示明确的AI岗位密度。",
+    "fingerprint": "b66e52c063fe7bff"
+  },
+  {
+    "title": "体制内降薪一半，还去吗？",
+    "url": "https://www.v2ex.com/t/1263973#reply88",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "35岁从业者在二线城市面临AI相关大厂内包管理岗与年包减半的体制内技术岗抉择，核心权衡是薪资增长、裁员风险与稳定预期。",
+    "tags": [
+      "AI就业",
+      "体制内",
+      "薪资对比",
+      "35岁危机",
+      "二线城市"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "包含二线城市AI产业链大厂内包管理岗与体制内技术岗的实际薪资对比及35岁职业风险，但仅为个体案例，尚未反映明确招聘需求或行业趋势。",
+    "fingerprint": "84d0aeaddb1c1d7e"
+  },
+  {
+    "title": "[秋招疑问] 大家知道系统工程师吗",
+    "url": "https://www.v2ex.com/t/1264329#reply10",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 2,
+    "summary": "系统工程师主要负责跨部门技术协调、整机联调与指标拆解，岗位跨行业迁移能力及小众行业锁定风险待确认。",
+    "tags": [
+      "系统工程师",
+      "岗位职责",
+      "职业迁移",
+      "秋招"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "仅体现求职者近期收到若干系统工程岗位及岗位职责，缺少具体企业、薪资、地点和 AI 行业关联性，且主要属于个人求助帖。",
+    "fingerprint": "9ac74d9e55298534"
+  },
+  {
+    "title": "不降薪找不到工作了吗？",
+    "url": "https://www.v2ex.com/t/1263776#reply90",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "求职者称杭州AI短剧公司给出25K×14，部分电商公司待遇更高，但异地社保缴纳不足、大小周较常见。",
+    "tags": [
+      "AI招聘",
+      "薪资待遇",
+      "城市选择",
+      "职场环境"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "包含AI公司offer、薪资及不同城市用工待遇的一线案例，但属于个人经验，样本有限且时效性不足。",
+    "fingerprint": "5803409c0532c71d"
+  },
+  {
+    "title": "40 岁和工作 1-2 年的应届生冲突，如果你是老板，或者以后要接手这个后端系统，你更愿意留谁",
+    "url": "https://www.v2ex.com/t/1263798#reply51",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 2,
+    "summary": "围绕40岁资深后端与工作1年的新人展开对比，反映部分雇主对经验、系统维护能力与AI工具熟练度的取舍倾向。",
+    "tags": [
+      "后端招聘",
+      "雇主偏好",
+      "AI工具能力",
+      "职场经验"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "包含后端岗位选人及雇主偏好讨论，但仅为个案观点，缺乏明确招聘需求、薪资或行业普遍性。",
+    "fingerprint": "30fa1b8bd387ff67"
+  },
+  {
+    "title": "请教一下海归入职地方国企的问题",
+    "url": "https://www.v2ex.com/t/1263834#reply110",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "海归IT金融人才获山东地市国企AI负责人邀约，税前约60万元，但权限有限且单位距离规模化用AI较远。",
+    "tags": [
+      "国企招聘",
+      "AI负责人",
+      "海归求职",
+      "泛金融",
+      "岗位薪酬"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "提供了地方国企AI相关岗位的薪资、职责与实际落地现状，但属于单一求职者个案，招聘市场代表性有限。",
+    "fingerprint": "08d1e65be0a7378a"
+  },
+  {
+    "title": "该不该跳槽去非财政拨款的研究院？",
+    "url": "https://www.v2ex.com/t/1264051#reply19",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 4,
+    "summary": "已通过事业单位 AI 研究院面试，可能平薪或降薪 10%，换取约 3 年稳定性；需权衡稳定性与长期职业发展。",
+    "tags": [
+      "AI研究院",
+      "事业单位",
+      "跳槽决策",
+      "薪资",
+      "职业稳定性"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-14",
+    "reason": "信息直接涉及 AI 研究院与私营小公司的求职选择，包含组织性质、稳定性、薪资及岗位发展等关键招聘信号，但尚未涉及具体岗位要求。",
+    "fingerprint": "fe5e6b722aba9f5b"
+  }
+]
