@@ -1,516 +1,771 @@
 [
   {
-    "title": "36氪首发 | 联想之星险峰联合领投，AI算力中心感知与效能管理方案商完成天使轮融资",
-    "url": "https://36kr.com/p/3863885024973832?f=rss",
+    "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+    "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "亚马逊云科技推出 Greenlight，通过生成智能体策略并进行形式化验证，帮助开发者提升 AI 智能体行为的可验证性与可靠性。",
+    "tags": [
+      "AI智能体",
+      "形式化验证",
+      "AWS",
+      "开发工具"
+    ],
+    "source": "InfoQ 中文",
+    "date": "2026-12-14",
+    "file": "01_行业地图/亚马逊云科技推出_Greenlight，用于为_AI_智能体生成策略并完成形式化验证_919535f21a2f23a8.md",
+    "fingerprint": "919535f21a2f23a8"
+  },
+  {
+    "title": "90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段",
+    "url": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "昇腾开源生态已覆盖90多个社区、累计贡献3500万行代码，并由应用迁移转向软硬件原生协同共建。",
+    "tags": [
+      "昇腾",
+      "开源生态",
+      "原生开发",
+      "AI基础设施"
+    ],
+    "source": "InfoQ 中文",
+    "date": "2026-12-14",
+    "file": "01_行业地图/90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段_e0a0d7597fb4fe97.md",
+    "fingerprint": "e0a0d7597fb4fe97"
+  },
+  {
+    "title": "Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关",
+    "url": "https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&utm_medium=article",
+    "industry": "物流",
+    "asset_type": "案例-成功",
+    "summary": "Uber 使用 AutoClean 自动识别并清理百万行过期代码及 1.6 万个废弃功能开关，展示 AI 提升大型代码库维护效率的应用。",
+    "tags": [
+      "AutoClean",
+      "Uber",
+      "代码清理",
+      "机器学习",
+      "软件工程"
+    ],
+    "source": "InfoQ 中文",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Uber_使用_AutoClean_清理百万行过期代码与_16000_个功能开关_dc4796bb04cc7fe7.md",
+    "fingerprint": "dc4796bb04cc7fe7"
+  },
+  {
+    "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+    "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "JetBrains 复盘自研编程智能体难以匹敌 Claude Code 的原因，并探讨其从传统 IDE 向 AI 编程工具转型的策略。",
+    "tags": [
+      "AI编程",
+      "Coding Agent",
+      "JetBrains",
+      "Claude Code",
+      "软件研发"
+    ],
+    "source": "InfoQ 中文",
+    "date": "2026-12-14",
+    "file": "01_行业地图/IDE_退居二线、自家_Coding_Agent_难敌_Claude_Code：JetBrains_复盘败局与出路_d71b9f897fa20a58.md",
+    "fingerprint": "d71b9f897fa20a58"
+  },
+  {
+    "title": "微信上线「方言转文字」，曾一度被造谣抹黑",
+    "url": "https://www.woshipm.com/ai/6510254.html",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "微信上线方言转文字功能，支持西南官话、闽方言、湘方言、粤方言等14类方言，覆盖24个省级行政区的171个城市。",
+    "tags": [
+      "语音识别",
+      "方言转文字",
+      "微信",
+      "产品落地"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/微信上线「方言转文字」，曾一度被造谣抹黑_a7472910867355ed.md",
+    "fingerprint": "a7472910867355ed"
+  },
+  {
+    "title": "从 201 斤减到 128 斤，我平时是怎么拿手机 AI 管住嘴的",
+    "url": "https://www.woshipm.com/ai/6510232.html",
+    "industry": "医疗",
+    "asset_type": "案例-成功",
+    "summary": "用户通过体脂秤记录三餐数据，并由蚂蚁阿福和Kimi识别餐食、估算热量与辅助控制饮食，118天从201斤减至128斤。",
+    "tags": [
+      "AI健康管理",
+      "大模型应用",
+      "Kimi",
+      "蚂蚁阿福",
+      "体重管理"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/从_201_斤减到_128_斤，我平时是怎么拿手机_AI_管住嘴的_a211b0ba8516145b.md",
+    "fingerprint": "a211b0ba8516145b"
+  },
+  {
+    "title": "来感受一下GPT-6.3 Astra迭代持续24小时的视觉盛宴吧。",
+    "url": "https://www.woshipm.com/ai/6510236.html",
+    "industry": "文娱",
+    "asset_type": "案例-成功",
+    "summary": "GPT-6.3 Astra借助本地工作站与六卡云端渲染矩阵连续运行近24小时，完成圆明园、北宋汴京及太空电梯等3D场景复原。",
+    "tags": [
+      "GPT-6.3 Astra",
+      "3D视觉生成",
+      "云端渲染",
+      "创意生产"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/来感受一下GPT-6.3_Astra迭代持续24小时的视觉盛宴吧。_b8522db1449e8654.md",
+    "fingerprint": "b8522db1449e8654"
+  },
+  {
+    "title": "烧掉6亿token，我决定开源1个专为GPT 6.3 Astra而生的3D PPT Skill",
+    "url": "https://www.woshipm.com/ai/6510234.html",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "作者基于GPT-6.3 Astra的持续运行和原生音视频感知能力，开源可在Blender中生成3D PPT的Skill，并分享高精建模实践。",
+    "tags": [
+      "大模型应用",
+      "3D PPT",
+      "Skill开源",
+      "Blender",
+      "内容生产"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/烧掉6亿token，我决定开源1个专为GPT_6.3_Astra而生的3D_PPT_Skill_2e6bf948c1836aab.md",
+    "fingerprint": "2e6bf948c1836aab"
+  },
+  {
+    "title": "清华校友做无线脑机接口获a16z领投，累计融资2.65亿美元，让失语者重新开口",
+    "url": "https://www.woshipm.com/ai/6510223.html",
+    "industry": "医疗",
+    "asset_type": "案例-成功",
+    "summary": "UCSF团队创办脑机接口公司Kaon，开发全植入式无线记录设备，尝试通过解码脑信号帮助失语者重新开口，累计融资2.65亿美元。",
+    "tags": [
+      "脑机接口",
+      "言语恢复",
+      "医疗器械",
+      "神经科技"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/清华校友做无线脑机接口获a16z领投，累计融资2.65亿美元，让失语者重新开口_c0d5b3c972d05913.md",
+    "fingerprint": "c0d5b3c972d05913"
+  },
+  {
+    "title": "一家中国 AI 音乐公司，没有照着 Suno 做产品，却做到了月收入200万美元",
+    "url": "https://www.woshipm.com/chuangye/6510195.html",
+    "industry": "文娱",
+    "asset_type": "案例-成功",
+    "summary": "中国 AI 音乐公司 ACE Studio 面向专业制作人提供歌曲换声演唱服务，今年7月月收入接近200万美元，约九成收入来自海外。",
+    "tags": [
+      "AI音乐",
+      "语音转换",
+      "音乐制作",
+      "商业化",
+      "海外市场"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/一家中国_AI_音乐公司，没有照着_Suno_做产品，却做到了月收入200万美元_ce893318b621d979.md",
+    "fingerprint": "ce893318b621d979"
+  },
+  {
+    "title": "Vibe coding 大败局，估值 1 亿美金一年关门，八成用户没赚到钱",
+    "url": "https://www.woshipm.com/chuangye/6510189.html",
+    "industry": "未分类",
+    "asset_type": "案例-失败",
+    "summary": "Mocha、Anything、Rocket.new等AI编程平台相继停服或衰退，主流平台流量普遍下滑，显示纯生成式开发产品商业化困难。",
+    "tags": [
+      "vibe coding",
+      "AI编程",
+      "产品关停",
+      "商业化失败"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/失败案例_v2/Vibe_coding_大败局，估值_1_亿美金一年关门，八成用户没赚到钱_5e26ace6f2b05167.md",
+    "fingerprint": "5e26ace6f2b05167"
+  },
+  {
+    "title": "从“用了AI”到“AI原生”：蚂蚁数科如何用Harness和Loop重塑企业级研发体系？",
+    "url": "https://www.woshipm.com/ai/6510093.html",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "蚂蚁数科通过Harness约束Agent、SIGN模型评估成熟度及FDE岗位重构人机分工，使老中台从L2升至L3，交付周期由18天缩短至7.8天。",
+    "tags": [
+      "AI原生研发",
+      "Agent",
+      "Harness",
+      "企业级AI",
+      "研发效能"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/从“用了AI”到“AI原生”：蚂蚁数科如何用Harness和Loop重塑企业级研发体系？_7dfcbe7daada9da3.md",
+    "fingerprint": "7dfcbe7daada9da3"
+  },
+  {
+    "title": "千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级 Agent OS",
+    "url": "https://www.woshipm.com/ai/6510186.html",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "千问办公上线应用功能并开放生态平台，通过Skill、Connector、专家套件和Agent SDK连接第三方SaaS，构建企业级Agent OS。",
+    "tags": [
+      "阿里",
+      "千问办公",
+      "企业Agent",
+      "开放平台",
+      "Agent SDK"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "01_行业地图/千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级_Agent_OS_148bfc1985593ea0.md",
+    "fingerprint": "148bfc1985593ea0"
+  },
+  {
+    "title": "刚刚，TRAE悄悄上线Agent Team，多Agent进入2.0时代！",
+    "url": "https://www.woshipm.com/ai/6510166.html",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "TRAE推出Agent Team，将产品、设计、研发和测试拆分为可配置智能体，并通过Agent Flow串联执行步骤，案例显示分工清晰可减少返工。",
+    "tags": [
+      "TRAE",
+      "多智能体",
+      "Agent Flow",
+      "软件研发",
+      "AI编程"
+    ],
+    "source": "人人都是产品经理",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/刚刚，TRAE悄悄上线Agent_Team，多Agent进入2.0时代！_9c27854218a9ebbf.md",
+    "fingerprint": "9c27854218a9ebbf"
+  },
+  {
+    "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+    "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+    "industry": "制造",
+    "asset_type": "案例-成功",
+    "summary": "光鉴科技发布Nova第一人称具身数据系统，通过头环、双腕环及随身设备采集真实环境数据，使训练数据从源头对齐机器人本体需求。",
+    "tags": [
+      "具身智能",
+      "机器人",
+      "数据采集",
+      "VLA",
+      "多模态大模型"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/从本体数据需求出发，光鉴科技发布_Nova_第一人称具身数据系统_93df9f7fe64cf34f.md",
+    "fingerprint": "93df9f7fe64cf34f"
+  },
+  {
+    "title": "对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配",
+    "url": "https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html",
     "industry": "制造",
     "asset_type": "行业洞察",
-    "summary": "芯感通完成数千万元天使轮融资，联想之星与险峰联合领投。公司聚焦AI算力基础设施中的电流与空间磁场感知领域，针对高密度、大电流场景下传统霍尔传感器噪声高、温漂大等痛点，提供精细化电源管理方案，本轮融资将用于芯片研发迭代与市场拓展。",
+    "summary": "智己LS9 2.0全系搭载全线控灵蜥数字底盘，并配置三颗激光雷达与英伟达Thor芯片，反映智能驾驶和底盘技术正成为旗舰新能源车竞争焦点。",
     "tags": [
-      "AI算力",
-      "传感器",
-      "芯片",
-      "数据中心",
-      "电源管理",
+      "智能汽车",
+      "全线控底盘",
+      "激光雷达",
+      "智能驾驶"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "01_行业地图/对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配_c4db5b30ecd05f52.md",
+    "fingerprint": "c4db5b30ecd05f52"
+  },
+  {
+    "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+    "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+    "industry": "制造",
+    "asset_type": "案例-成功",
+    "summary": "材料智能引擎公司元材新界完成近亿元Seed+轮融资，将投入跨尺度材料基础模型、研发平台及工业试点建设。",
+    "tags": [
+      "材料大模型",
+      "智能制造",
+      "产业试点",
       "融资"
     ],
-    "source": "36氪",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\36氪首发___联想之星险峰联合领投，AI算力中心感知与效能管理方案商完成天使轮融资_5caf696af472cf9c.md",
-    "fingerprint": "5caf696af472cf9c"
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/独家___成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎_45a20ae3e3d474e3.md",
+    "fingerprint": "45a20ae3e3d474e3"
   },
   {
-    "title": "xAI发布Grok Skills并更新用于工具调用的Responses API",
-    "url": "https://www.infoq.cn/article/hmME4JhKTJUYJy9DNEJ2?utm_source=rss&utm_medium=article",
+    "title": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\"",
+    "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
     "industry": "未分类",
     "asset_type": "行业洞察",
-    "summary": "xAI发布Grok Skills功能，允许用户自定义AI助手能力，并更新Responses API以支持更灵活的工具调用功能。这是Grok大模型平台的开发者能力扩展。",
+    "summary": "德勤指出仅5%的企业认为物理AI正在改变组织、3%已完成整合，预计三年后分别升至41%和18%，规模化复制是下一阶段关键。",
     "tags": [
-      "xAI",
-      "Grok",
-      "API",
-      "工具调用",
-      "大模型平台"
-    ],
-    "source": "InfoQ 中文",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\xAI发布Grok_Skills并更新用于工具调用的Responses_API_b2ac526f8e20010d.md",
-    "fingerprint": "b2ac526f8e20010d"
-  },
-  {
-    "title": "优步通过实时信号与Listwise排序改进餐厅推荐",
-    "url": "https://www.infoq.cn/article/yz1xWttyNqlIdBbF7GOR?utm_source=rss&utm_medium=article",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "Uber 分享其如何利用实时用户信号（如位置、浏览历史）与 Listwise 排序学习方法改进餐厅推荐系统，提升推荐相关性",
-    "tags": [
-      "推荐系统",
-      "排序学习",
-      "实时计算",
-      "O2O"
-    ],
-    "source": "InfoQ 中文",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\优步通过实时信号与Listwise排序改进餐厅推荐_176d44edaab45736.md",
-    "fingerprint": "176d44edaab45736"
-  },
-  {
-    "title": "从“机审+人审”到“AI-Native”：大模型与 Agent 驱动内容风控智能化升级｜AICon上海",
-    "url": "https://www.infoq.cn/article/qTF6xLMZmM5vJe0L9twb?utm_source=rss&utm_medium=article",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "探讨互联网平台内容风控从传统「机审+人审」模式向「AI-Native」架构演进，分享大模型与Agent技术如何赋能内容审核的智能化升级，涉及具体技术路径和实践经验。",
-    "tags": [
-      "大模型",
-      "Agent",
-      "内容风控",
-      "AIGC安全",
-      "智能审核"
-    ],
-    "source": "InfoQ 中文",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\从“机审+人审”到“AI-Native”：大模型与_Agent_驱动内容风控智能化升级｜AICon上海_4137614df4989cb6.md",
-    "fingerprint": "4137614df4989cb6"
-  },
-  {
-    "title": "从Replika到HereAfter：海外数字永生产品已跑通三条路径，国内机会在哪？",
-    "url": "https://www.woshipm.com/ai/6417927.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "文章系统梳理了海外AI数字永生产品的发展现状，总结出三条商业化路径，并深入探讨技术实现、身份同一性及伦理挑战等核心问题，为理解AI在情感陪伴领域落地提供参考。",
-    "tags": [
-      "数字永生",
-      "情感AI",
-      "AI陪伴",
-      "Replika",
-      "LLM应用",
-      "行业分析"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\从Replika到HereAfter：海外数字永生产品已跑通三条路径，国内机会在哪？_caa5fb119f25c5a0.md",
-    "fingerprint": "caa5fb119f25c5a0"
-  },
-  {
-    "title": "B端AI上线后没人用，问题可能不在模型",
-    "url": "https://www.woshipm.com/ai/6413943.html",
-    "industry": "制造",
-    "asset_type": "行业洞察",
-    "summary": "文章剖析B端AI产品上线后用户不愿使用的核心原因，指出问题往往不在模型能力，而是AI未能降低用户完成工作的总成本。具体分析数据来源透明化、结果可编辑性、风险分级机制等九大痛点，探讨如何让AI真正融入业务流程而非沦为摆设。",
-    "tags": [
-      "B端AI",
-      "产品落地",
-      "用户体验",
-      "企业应用",
-      "痛点分析"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\B端AI上线后没人用，问题可能不在模型_9037bed520234be0.md",
-    "fingerprint": "9037bed520234be0"
-  },
-  {
-    "title": "七家诊所找了三个月，没找到「变美」的标签-深度学习和监督学习，各自能做什么",
-    "url": "https://www.woshipm.com/ai/6417848.html",
-    "industry": "医疗",
-    "asset_type": "行业洞察",
-    "summary": "文章以成都某医美连锁客户寻找AI解决方案的真实需求为切入点，分析深度学习在皮肤检测（图像识别）上的成熟应用，与监督学习在治疗方案推荐（效果标签难以定义）上的困境，探讨AI在医美行业的实际价值边界与落地局限。",
-    "tags": [
-      "医美",
-      "深度学习",
-      "监督学习",
-      "皮肤检测",
-      "AI落地",
-      "行业洞察"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\七家诊所找了三个月，没找到「变美」的标签-深度学习和监督学习，各自能做什么_4458979ca203c771.md",
-    "fingerprint": "4458979ca203c771"
-  },
-  {
-    "title": "保利威直播官方Skill支持WorkBuddy调用，对话式运营管理企业直播",
-    "url": "https://www.woshipm.com/ai/6418019.html",
-    "industry": "文娱",
-    "asset_type": "案例-成功",
-    "summary": "保利威官方Skill上线WorkBuddy生态，用户可通过自然语言对话完成直播创建、频道配置、权限管理、商品上架、营销表单创建、数据统计等操作，实现从传统系统操作到对话执行的体验升级。",
-    "tags": [
-      "企业直播",
-      "AI对话",
-      "Skill生态",
-      "工作流自动化",
-      "SaaS"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\保利威直播官方Skill支持WorkBuddy调用，对话式运营管理企业直播_a59c19f5f730aa61.md",
-    "fingerprint": "a59c19f5f730aa61"
-  },
-  {
-    "title": "数据产品的 AI 实践1：在不确定中寻找确定",
-    "url": "https://www.woshipm.com/share/6417948.html",
-    "industry": "制造",
-    "asset_type": "行业洞察",
-    "summary": "文章探讨AI编程工具（如Claude）在数据部门的应用实践。作者指出当前数据仓库仍采用传统手写代码方式，通过对比前端80%的AI代码覆盖率，验证了AI生成SQL指标的可行性，同时揭示了元数据管理不完善等数据治理问题，说明AI应用正在倒逼企业数据基建升级。",
-    "tags": [
-      "AI coding",
-      "数据治理",
-      "Claude",
-      "SQL生成",
-      "数据仓库",
-      "企业数字化"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\数据产品的_AI_实践1：在不确定中寻找确定_ffa5d67e0b09ecfd.md",
-    "fingerprint": "ffa5d67e0b09ecfd"
-  },
-  {
-    "title": "AI 助手分裂成两个物种，腾讯的Marvis 押对了",
-    "url": "https://www.woshipm.com/ai/6417924.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "文章深度体验腾讯AI工具Marvis，该产品突破传统对话框交互模式，可直接操控操作系统完成文件管理、软件安装等复杂任务。揭示AI竞争焦点正从「智商」转向「动手能力」，背后有微软、英特尔等技术加持，是下一代AI助手的重要探索。",
-    "tags": [
-      "AI助手",
-      "数字助手",
-      "操作系统操控",
-      "腾讯",
-      "产品体验",
-      "AI进化趋势"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\AI_助手分裂成两个物种，腾讯的Marvis_押对了_a0c76e2cd973692a.md",
-    "fingerprint": "a0c76e2cd973692a"
-  },
-  {
-    "title": "微信开放A2A，交互的背后藏着设计师都在关注的未来趋势",
-    "url": "https://www.woshipm.com/ai/6415783.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "微信与手机厂商合作开放A2A（Agent-to-Agent）智能体互联能力，让手机AI语音助手可直接调用微信核心功能（发消息、打视频等），实现从\"点按\"到\"对话\"的交互方式转变，这是AI Agent在社交场景落地的具体案例。",
-    "tags": [
-      "AI Agent",
-      "A2A协议",
-      "微信生态",
-      "交互设计",
-      "语音助手",
-      "智能终端"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\微信开放A2A，交互的背后藏着设计师都在关注的未来趋势_d8c9e0d133586e44.md",
-    "fingerprint": "d8c9e0d133586e44"
-  },
-  {
-    "title": "信任阶梯：如何让用户敢把任务交给 Agent",
-    "url": "https://www.woshipm.com/ai/6415576.html",
-    "industry": "未分类",
-    "asset_type": "行业洞察",
-    "summary": "探讨AI Agent产品中用户信任建立的难题，提出信任校准、阶梯授权与边界感知三大机制，通过GitLab等案例揭示过度自动化与信任不足的双重陷阱，给出可复用的自主权分级框架，为Agent产品设计提供参考。",
-    "tags": [
-      "AI Agent",
-      "用户信任",
-      "产品设计",
-      "人机交互",
-      "自动化",
-      "阶梯授权"
-    ],
-    "source": "人人都是产品经理",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\信任阶梯：如何让用户敢把任务交给_Agent_6595927e08d39aca.md",
-    "fingerprint": "6595927e08d39aca"
-  },
-  {
-    "title": "阿里发布视频生成模型HappyHorse 1.1：五大维度全面升级",
-    "url": "https://www.leiphone.com/category/industrynews/dDawO7xmw3NKpAb9.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "阿里巴巴于6月22日发布视频生成模型HappyHorse 1.1，较1.0版本在动态表现力、主体一致性、指令遵循、视觉质感和音频能力五大维度进行系统性升级，针对动作迟缓、节奏不足等问题进行了优化，提升了运动建模与时序一致性能力。",
-    "tags": [
-      "视频生成",
-      "阿里大模型",
-      "AIGC",
-      "多模态模型",
-      "HappyHorse"
+      "物理AI",
+      "企业落地",
+      "德勤",
+      "可复制性"
     ],
     "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\阿里发布视频生成模型HappyHorse_1.1：五大维度全面升级_2cf0604082856794.md",
-    "fingerprint": "2cf0604082856794"
+    "date": "2026-12-14",
+    "file": "01_行业地图/物理AI从加速走向兑现，_德勤的关键词是_可复制性__0e2b493c52e28785.md",
+    "fingerprint": "0e2b493c52e28785"
   },
   {
-    "title": "AI黑客越来越凶？奇安信推出AI时代的全栈式产品矩阵",
-    "url": "https://www.leiphone.com/category/industrynews/Qf46ogEyAl3ohR5s.html",
-    "industry": "政务",
+    "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+    "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+    "industry": "制造",
     "asset_type": "案例-成功",
-    "summary": "奇安信发布AI时代全栈式安全产品矩阵，回应黑客用AI批量攻击新威胁。首发「威胁分析数字专家」以「对话即研判」为核心，覆盖IOC研判、样本归因、APT分析等场景。董事长齐向东指出AI武器化风险扩散，政企需建设「三位一体」内生安全纵深防御体系。",
+    "summary": "慧启动元获多家产业方数千万元投资，主推具身智能体控制器与作业调度大脑，通过整合感知、推理、执行和任务调度，使机器人由单点演示走向真实作业系统。",
+    "tags": [
+      "具身智能",
+      "机器人",
+      "产业投资",
+      "作业调度",
+      "制造业"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/为什么这家新成立具身智能公司能连获产业方投资？_941d389d007bba7f.md",
+    "fingerprint": "941d389d007bba7f"
+  },
+  {
+    "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+    "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+    "industry": "零售",
+    "asset_type": "案例-成功",
+    "summary": "IDC数据显示，追觅扫地机2026年前三季度在欧洲出货量和销售额均居首，份额分别为34.1%和35.8%，产品应用高速数字马达、智能算法及仿生越障技术。",
+    "tags": [
+      "扫地机器人",
+      "智能算法",
+      "欧洲市场",
+      "消费机器人",
+      "IDC"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一_b4ebbb3f18c37423.md",
+    "fingerprint": "b4ebbb3f18c37423"
+  },
+  {
+    "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+    "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+    "industry": "零售",
+    "asset_type": "案例-成功",
+    "summary": "IDC数据显示，追觅扫地机2026年前三季度欧洲出货量和销售额份额分别为34.1%和35.8%，均居第一。",
+    "tags": [
+      "智能扫地机",
+      "家用机器人",
+      "欧洲市场",
+      "市场占有率"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/2026年前三季度，追觅扫地机销额出货量位居欧洲第一_d70d0f0d625293b6.md",
+    "fingerprint": "d70d0f0d625293b6"
+  },
+  {
+    "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+    "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "金山办公推出企业级AI办公智能体WPS Comate，依托WPS 365客户与产品基础，探索AI进入组织业务场景并沉淀经验的企业服务模式。",
+    "tags": [
+      "AI办公",
+      "企业服务",
+      "智能体",
+      "WPS Comate",
+      "金山办公"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "01_行业地图/AI办公进企业，WPS_Comate的To_B生意怎么做？_e20fceea345fe098.md",
+    "fingerprint": "e20fceea345fe098"
+  },
+  {
+    "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+    "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "ATEC2026以真实山地环境测试具身智能，机器人需在60分钟内完成越野、垃圾分类和复杂地形越障等任务。",
+    "tags": [
+      "具身智能",
+      "机器人",
+      "真实环境评测",
+      "越野作业",
+      "垃圾分类"
+    ],
+    "source": "雷锋网",
+    "date": "2026-12-14",
+    "file": "01_行业地图/打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”_c18ca6c9bf1a8aed.md",
+    "fingerprint": "c18ca6c9bf1a8aed"
+  },
+  {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "AllenAI 借助 Google Cloud TPU 训练下一代 Olmo 大模型，披露模型训练基础设施与技术实践。",
+    "tags": [
+      "大模型训练",
+      "TPU",
+      "Olmo",
+      "云算力"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Training_the_next_Olmo_with_Google_Cloud_TPUs_9ef1b9edf7b512a1.md",
+    "fingerprint": "9ef1b9edf7b512a1"
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "QVAC发布TranscribePsy2多语言语音识别方案，通过模型优化提升识别准确率，并支持从手机端到GPU环境的实际部署。",
+    "tags": [
+      "语音识别",
+      "多语言",
+      "端侧部署",
+      "GPU部署",
+      "QVAC"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/QVAC_TranscribePsy2__More_Accurate_Multilingual_Speech_Recog_82fc6972fdfeb809.md",
+    "fingerprint": "82fc6972fdfeb809"
+  },
+  {
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "industry": "文娱",
+    "asset_type": "案例-成功",
+    "summary": "Phonon TTS 新增对15种语言的支持，展示了多语言语音合成技术在内容生成与语音交互场景中的产品化落地。",
+    "tags": [
+      "文本转语音",
+      "语音合成",
+      "多语言",
+      "产品落地"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Phonon_TTS_now_speaks_15_languages_5579f56a8bed485b.md",
+    "fingerprint": "5579f56a8bed485b"
+  },
+  {
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "industry": "医疗",
+    "asset_type": "案例-成功",
+    "summary": "Color 通过采用 Hugging Face 开放模型加速语音类产品 beta 开发，体现开源大模型降低研发门槛、缩短迭代周期的应用价值。",
+    "tags": [
+      "开放模型",
+      "语音AI",
+      "产品开发"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Accelerating_Color’s_beta_development_with_open_models_9bd3d4e6b31346f4.md",
+    "fingerprint": "9bd3d4e6b31346f4"
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "industry": "政务",
+    "asset_type": "行业洞察",
+    "summary": "介绍欧盟人工智能办公室有害操纵能力评测的开放标准化报告方法，提升评测结果的可比性、透明度和可复现性。",
+    "tags": [
+      "AI治理",
+      "安全评测",
+      "欧盟AI办公室",
+      "标准化报告"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "01_行业地图/Open,_Standardized_Reporting_for_the_EU_AI_Office’s_Harmful__18bd753c9fdd36c9.md",
+    "fingerprint": "18bd753c9fdd36c9"
+  },
+  {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "IBM Research展示CUGA智能体如何接收指令、调用工具执行任务并反馈执行结果。",
+    "tags": [
+      "智能体",
+      "IBM Research",
+      "CUGA",
+      "工具调用",
+      "任务执行"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Agents_That_Wake_Up__How_CUGA_Listens,_Acts_and_Reports_Back_e1f4fe42c227a408.md",
+    "fingerprint": "e1f4fe42c227a408"
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "industry": "制造",
+    "asset_type": "案例-成功",
+    "summary": "Multiverse Computing发布边缘端Physical AI模型Ash，面向资源受限的机器人设备，强调紧凑部署与本地推理能力。",
+    "tags": [
+      "Physical AI",
+      "具身智能",
+      "边缘AI",
+      "机器人",
+      "Multiverse Computing"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Ash__a_leading_Physical_AI_model_built_for_the_edge_d00cc56b7a1b8778.md",
+    "fingerprint": "d00cc56b7a1b8778"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "Qwen 4 主打端侧智能，在设备本地运行大模型能力，代表大模型向终端本地部署演进的落地方向。",
+    "tags": [
+      "Qwen4",
+      "端侧AI",
+      "大模型",
+      "本地部署"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "01_行业地图/Welcome_Qwen_4__Cutting-edge_intelligence_on-device_b5b9a60d3c2262bb.md",
+    "fingerprint": "b5b9a60d3c2262bb"
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "IBM 发布 Granite Docling V2，以紧凑型视觉语言模型实现文档到结构化内容的端到端转换，适合企业文档处理场景。",
+    "tags": [
+      "文档转换",
+      "视觉语言模型",
+      "多模态",
+      "IBM Granite",
+      "Docling"
+    ],
+    "source": "Hugging Face Blog",
+    "date": "2026-12-14",
+    "file": "01_行业地图/Granite_Docling_V2__Compact_Vision-Language_Models_for_End-t_80835d57a3d752a1.md",
+    "fingerprint": "80835d57a3d752a1"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "Mozilla 使用 GPT-6 Cyber 测试 Firefox，约三周发现 146 个漏洞，工程师随后审核发现并把关修复流程。",
+    "tags": [
+      "Mozilla",
+      "GPT-6 Cyber",
+      "软件安全",
+      "漏洞检测",
+      "代码测试"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/How_Mozilla_used_GPT-6_Cyber_to_find_146_Firefox_bugs_6c54221a8c852f8a.md",
+    "fingerprint": "6c54221a8c852f8a"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "industry": "医疗",
+    "asset_type": "案例-成功",
+    "summary": "OpenAI与Ligo Biosciences推出CryoAnalysisBench，以100项冷冻电镜任务评测AI分子结构重建能力，GPT-6.2 Astra在部分简单任务中达到专家水平。",
+    "tags": [
+      "冷冻电镜",
+      "分子结构重建",
+      "大模型评测",
+      "生物医药"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Reconstructing_molecular_structures_with_AI_b7e06e1563d92feb.md",
+    "fingerprint": "b7e06e1563d92feb"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "OpenAI 与月之暗面合作，在 ChatGPT 中加入对话内暴力风险提示、引导求助资源，并对高风险账户实施临时暂停，以减少暴力相关伤害，是大模型安全防护措施的具体落地案例。",
+    "tags": [
+      "大模型安全",
+      "内容治理",
+      "产品落地",
+      "ChatGPT",
+      "月之暗面"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/OpenAI_and_Moonshot_partner_to_introduce_earlier_interventio_3ddaf810aca58e5b.md",
+    "fingerprint": "3ddaf810aca58e5b"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "industry": "制造",
+    "asset_type": "行业洞察",
+    "summary": "马自达与 OpenAI 探索将 AI 智能体用于汽车设计，通过仿真测试碰撞部件、分析空气动力学并辅助后续研发。",
+    "tags": [
+      "汽车设计",
+      "AI智能体",
+      "碰撞仿真",
+      "空气动力学",
+      "制造研发"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "01_行业地图/How_Mazda_and_OpenAI_are_rethinking_automotive_design_with_A_1053ece2f7d69c81.md",
+    "fingerprint": "1053ece2f7d69c81"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "industry": "未分类",
+    "asset_type": "行业洞察",
+    "summary": "OpenAI估算回答ChatGPT和Codex查询所消耗的能源、水资源及碳排放，并披露相关研究方法、结果与局限。",
+    "tags": [
+      "AI基础设施",
+      "资源消耗",
+      "碳排放",
+      "绿色AI"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "01_行业地图/How_much_water_and_electricity_does_AI_use__fff8f84ea9b85e94.md",
+    "fingerprint": "fff8f84ea9b85e94"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "OpenAI利用Codex协调关键漏洞响应，在补丁发布前评估软件产品风险并测试安全防御能力。",
     "tags": [
       "网络安全",
-      "AI防御",
-      "威胁检测",
-      "智能安全",
-      "大模型安全"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\AI黑客越来越凶？奇安信推出AI时代的全栈式产品矩阵_fd5a381f8742444d.md",
-    "fingerprint": "fd5a381f8742444d"
-  },
-  {
-    "title": "Robotaxi匍匐前进十年：烧掉千亿后，终于要赚钱了？",
-    "url": "https://www.leiphone.com/category/transportation/pb4PRACFvXFd32lY.html",
-    "industry": "物流",
-    "asset_type": "行业洞察",
-    "summary": "文章回顾Robotaxi十年发展历程，从2021年前资本热潮到2024年行业寒冬，再到2025年回暖。小马智行宣布广深单城盈利并计划2030年车队扩至10万辆；哈啰、Momenta等新玩家入局；国内市场Robotaxi融资超57亿元。文章同时呈现了行业对L4级自动驾驶商业模式的争议与反思。",
-    "tags": [
-      "Robotaxi",
-      "自动驾驶",
-      "无人驾驶",
-      "商业化",
-      "出行",
-      "小马智行"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\Robotaxi匍匐前进十年：烧掉千亿后，终于要赚钱了？_8936413b1ac2d6d6.md",
-    "fingerprint": "8936413b1ac2d6d6"
-  },
-  {
-    "title": "LiblibAI 母公司完成近 3 亿美元融资：AI 应用层开始进入「收入说话」的阶段",
-    "url": "https://www.leiphone.com/category/ai/M6tymyAI0col1cpj.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "AI 图像生成平台 LiblibAI 母公司完成近 3 亿美元融资，由天使投资者王小川参与。本轮融资显示 AI 应用层正从单纯技术竞争转向商业化验证阶段，平台收入能力成为核心评估指标。",
-    "tags": [
-      "AI应用",
-      "图像生成",
-      "融资",
-      "商业化",
-      "AIGC"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\LiblibAI_母公司完成近_3_亿美元融资：AI_应用层开始进入「收入说话」的阶段_a8999add854add86.md",
-    "fingerprint": "a8999add854add86"
-  },
-  {
-    "title": "Claude Code 修了几个小 bug，却揭开了 Agent 落地的大麻烦",
-    "url": "https://www.leiphone.com/category/ai/Fkjtf266Ai0l43XB.html",
-    "industry": "文娱",
-    "asset_type": "行业洞察",
-    "summary": "文章以 Anthropic 的 Claude Code 在修复 bug 过程中的发现为切入点，深入剖析 AI Agent 在实际软件开发和代码维护场景中面临的技术挑战，包括上下文管理、任务分解、多步骤推理等方面的局限性，为 AI 编程工具的工程落地提供有价值的实践洞察。",
-    "tags": [
-      "Claude",
-      "Claude Code",
-      "Anthropic",
-      "AI Agent",
-      "软件开发",
-      "编程工具",
-      "工程落地"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\Claude_Code_修了几个小_bug，却揭开了_Agent_落地的大麻烦_a7d1e24f8cdff36f.md",
-    "fingerprint": "a7d1e24f8cdff36f"
-  },
-  {
-    "title": "AI 太烧钱！微软选择「倒戈」DeepSeek",
-    "url": "https://www.leiphone.com/category/ai/66F6EZoPUvuBgKtF.html",
-    "industry": "制造",
-    "asset_type": "行业洞察",
-    "summary": "据报道微软在AI成本压力下选择采用DeepSeek开源模型，反映大厂在AI落地中对成本控制的考量，透露AI行业从盲目追求大模型向务实应用转型的信号。",
-    "tags": [
-      "微软",
-      "DeepSeek",
-      "成本优化",
-      "开源模型",
-      "AI落地"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\AI_太烧钱！微软选择「倒戈」DeepSeek_a9e65e928f84734f.md",
-    "fingerprint": "a9e65e928f84734f"
-  },
-  {
-    "title": "从代码到产线：恩和发布 BPL 协议语言，定义生物制造的“工业级编译器”",
-    "url": "https://www.leiphone.com/category/industrynews/YWWglepflccEwGzS.html",
-    "industry": "制造",
-    "asset_type": "行业洞察",
-    "summary": "恩和科技在 bioRxiv 发布 BPL（Biology Protocol Language）及其生成管线 BPL-COGEN，首次为生物实验协议建立形式化语言体系，旨在打通 Physical AI 进入物理世界的标准接口，为生物制造提供类似编译器的标准化工具。",
-    "tags": [
-      "生物制造",
-      "协议语言",
-      "AI工具",
-      "Physical AI",
-      "bioRxiv"
-    ],
-    "source": "雷锋网",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\从代码到产线：恩和发布_BPL_协议语言，定义生物制造的“工业级编译器”_3647645fa90a7161.md",
-    "fingerprint": "3647645fa90a7161"
-  },
-  {
-    "title": "Samsung Electronics brings ChatGPT and Codex to employees",
-    "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
-    "industry": "制造",
-    "asset_type": "案例-成功",
-    "summary": "三星电子在全球范围内部署ChatGPT Enterprise和Codex，成为OpenAI最大规模的企业级AI部署之一。该部署面向三星全球员工，旨在提升工作效率和生产力，标志着AI工具在大型制造企业中的规模化应用落地。",
-    "tags": [
-      "ChatGPT Enterprise",
+      "漏洞响应",
       "Codex",
-      "企业AI部署",
-      "三星",
-      "制造业转型"
+      "大模型应用"
     ],
     "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\Samsung_Electronics_brings_ChatGPT_and_Codex_to_employees_8f1f766367d241a6.md",
-    "fingerprint": "8f1f766367d241a6"
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Scaling_a_coordinated_response_to_critical_vulnerabilities_3ed97f7974cc39a4.md",
+    "fingerprint": "3ed97f7974cc39a4"
   },
   {
-    "title": "How Preply combines AI and human tutors to personalize learning",
-    "url": "https://openai.com/index/preply",
-    "industry": "教育",
-    "asset_type": "案例-成功",
-    "summary": "Preply 语言学习平台集成 OpenAI 技术，推出 AI 生成课程摘要功能，为学习者提供个性化反馈和语言练习，实现 AI 与人类导师协同教学的场景化应用",
-    "tags": [
-      "AI教育",
-      "个性化学习",
-      "语言学习",
-      "OpenAI应用",
-      "人机协同"
-    ],
-    "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\How_Preply_combines_AI_and_human_tutors_to_personalize_learn_fbf669447adfc7ad.md",
-    "fingerprint": "fbf669447adfc7ad"
-  },
-  {
-    "title": "BBVA puts AI at the core of banking with OpenAI",
-    "url": "https://openai.com/index/bbva",
-    "industry": "金融",
-    "asset_type": "案例-成功",
-    "summary": "BBVA将ChatGPT Enterprise规模化部署至全球10万名员工，与OpenAI深度合作加速AI驱动的银行业务转型，成为金融业企业级AI应用的标杆案例。",
-    "tags": [
-      "金融",
-      "企业级AI",
-      "ChatGPT",
-      "OpenAI",
-      "数字化转型",
-      "内部赋能"
-    ],
-    "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\BBVA_puts_AI_at_the_core_of_banking_with_OpenAI_af53dae657373ea0.md",
-    "fingerprint": "af53dae657373ea0"
-  },
-  {
-    "title": "How an astrophysicist uses Codex to help simulate black holes",
-    "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
-    "industry": "文娱",
-    "asset_type": "案例-成功",
-    "summary": "OpenAI 发布天体物理学家 Chi-kwan Chan 使用 Codex AI 编程助手辅助构建黑洞模拟程序的案例，展示 AI 工具在极端物理学研究和爱因斯坦广义相对论验证中的实际应用价值。",
-    "tags": [
-      "AI工具",
-      "科学研究",
-      "黑洞模拟",
-      "Codex",
-      "OpenAI",
-      "物理学"
-    ],
-    "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\How_an_astrophysicist_uses_Codex_to_help_simulate_black_hole_92149e932fe491d9.md",
-    "fingerprint": "92149e932fe491d9"
-  },
-  {
-    "title": "OpenAI to acquire Ona",
-    "url": "https://openai.com/index/openai-to-acquire-ona",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "industry": "未分类",
-    "asset_type": "行业洞察",
-    "summary": "OpenAI 宣布收购 Ona 公司，旨在通过 Ona 的安全持久云环境技术扩展 Codex 产品能力，使 AI 代理能够在企业工作流中长时间连续运行，提升企业级 AI 应用体验。",
+    "asset_type": "案例-成功",
+    "summary": "Perplexity 在 AI 搜索产品中采用 GPT-6 Astra、GPT-6 Sol，并通过 Codex 与 Daybreak 辅助复杂任务处理和软件工程。",
     "tags": [
-      "OpenAI",
+      "AI搜索",
+      "Perplexity",
       "Codex",
-      "企业AI",
-      "AI代理",
-      "收购"
+      "软件工程"
     ],
     "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\OpenAI_to_acquire_Ona_d2014eb9561d8322.md",
-    "fingerprint": "d2014eb9561d8322"
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Perplexity_builds_and_secures_AI_search_with_Codex_and_Daybr_d5124ab14228e417.md",
+    "fingerprint": "d5124ab14228e417"
   },
   {
-    "title": "PRC-linked influence operations are targeting AI debates in the US",
-    "url": "https://openai.com/index/prc-linked-influence-operations-ai-debates",
-    "industry": "政务",
-    "asset_type": "行业洞察",
-    "summary": "OpenAI发布安全报告，详细说明了与中国政府相关的影响力行动如何利用AI技术针对美国科技辩论、数据中心叙事、关税政策及ChatGPT虚假信息进行操作，属于AI安全与信息战领域的行业洞察。",
-    "tags": [
-      "AI安全",
-      "影响力行动",
-      "信息安全",
-      "OpenAI",
-      "虚假信息"
-    ],
-    "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "01_行业地图\\PRC-linked_influence_operations_are_targeting_AI_debates_in__350b406bc3b6305e.md",
-    "fingerprint": "350b406bc3b6305e"
-  },
-  {
-    "title": "From data to decisions: how LSEG is scaling trusted AI",
-    "url": "https://openai.com/index/lseg",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
     "industry": "金融",
     "asset_type": "案例-成功",
-    "summary": "LSEG 作为全球金融数据基础设施提供商，与 OpenAI 合作将 AI 能力扩展至其全球业务，实现洞察加速、发布周期缩短，并赋能 4000 名员工使用可信 AI 技术进行决策。",
+    "summary": "投资机构Millennium与OpenAI达成多年协议，扩大ChatGPT和Codex使用范围，并引入OpenAI工程师持续支持其团队落地。",
     "tags": [
-      "金融",
-      "OpenAI",
-      "企业AI落地",
-      "LLM应用",
-      "数据驱动决策"
+      "投资管理",
+      "ChatGPT",
+      "Codex",
+      "企业合作"
     ],
     "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\From_data_to_decisions__how_LSEG_is_scaling_trusted_AI_5722d5b53cca4f2a.md",
-    "fingerprint": "5722d5b53cca4f2a"
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Millennium_expands_access_to_OpenAI_models_and_expertise_1bead13b74a6c60f.md",
+    "fingerprint": "1bead13b74a6c60f"
   },
   {
-    "title": "How engineers at Nextdoor use Codex to build without limits",
-    "url": "https://openai.com/index/nextdoor",
-    "industry": "文娱",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "industry": "未分类",
     "asset_type": "案例-成功",
-    "summary": "Nextdoor 工程师使用 OpenAI Codex 和 GPT-5.5 进行代码审查、调查难以复现的问题、跨平台构建开发，聚焦产品成果，提升工程效率。",
-    "tags": [
-      "AI编程工具",
-      "代码审查",
-      "开发者效率",
-      "社交平台"
-    ],
-    "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\How_engineers_at_Nextdoor_use_Codex_to_build_without_limits_b7e1f4e50a1893ff.md",
-    "fingerprint": "b7e1f4e50a1893ff"
-  },
-  {
-    "title": "What Codex unlocks for Notion",
-    "url": "https://openai.com/index/notion",
-    "industry": "文娱",
-    "asset_type": "案例-成功",
-    "summary": "OpenAI 官方博客详细介绍了 Notion 如何利用 Codex 实现一键生成代码规格文档、为网页构建 AI 语音输入功能，并帮助小型工程团队实现生产力倍增的具体实践。",
+    "summary": "Sierra使用Codex构建并扩展内部AI平台，帮助员工检索答案、准备会议、编写代码，将原需3个月的工作压缩至2天。",
     "tags": [
       "Codex",
-      "Notion",
+      "内部AI平台",
+      "员工赋能",
       "代码生成",
-      "AI开发工具",
-      "工程效率"
+      "AI编程"
     ],
     "source": "OpenAI Blog",
-    "date": "2026-06-22",
-    "file": "06_案例库\\成功案例_v2\\What_Codex_unlocks_for_Notion_b8e0078b45a783c3.md",
-    "fingerprint": "b8e0078b45a783c3"
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Sierra_completes_3_months_of_work_in_2_days_with_Codex_a58a0fbe6bdda4cf.md",
+    "fingerprint": "a58a0fbe6bdda4cf"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "industry": "金融",
+    "asset_type": "案例-成功",
+    "summary": "Intuit结合其财税业务上下文与OpenAI网络安全能力打造NightFalcon，自动调查复杂安全事件并引导修复。",
+    "tags": [
+      "Intuit",
+      "NightFalcon",
+      "OpenAI",
+      "网络安全",
+      "工作流自动化"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Intuit_and_OpenAI_build_NightFalcon_to_secure_complex_workfl_1c938e523b2b9032.md",
+    "fingerprint": "1c938e523b2b9032"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "Pillsbury首席AI官介绍如何利用AI帮助律师调用公司过往案例与集体法律知识，同时保留专业判断。",
+    "tags": [
+      "大模型",
+      "法律",
+      "知识管理",
+      "企业应用"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/Pillsbury_is_rethinking_access_to_its_collective_legal_knowl_4733eb527fbf405e.md",
+    "fingerprint": "4733eb527fbf405e"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "industry": "未分类",
+    "asset_type": "案例-成功",
+    "summary": "Leave a Nest 的 CIO George Yoshida 将 AI 助手“dot”用于发现演示中的过期幻灯片，并在 Slack 中处理 IT 请求。",
+    "tags": [
+      "OpenAI",
+      "AI助手",
+      "企业IT",
+      "Slack"
+    ],
+    "source": "OpenAI Blog",
+    "date": "2026-12-14",
+    "file": "06_案例库/成功案例_v2/How_Leave_a_Nest’s_CIO_caught_an_outdated_slide_with_his_dot_91aa17456d971f93.md",
+    "fingerprint": "91aa17456d971f93"
   }
 ]
