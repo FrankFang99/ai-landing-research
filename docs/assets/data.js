@@ -3,12 +3,12 @@
  * 格式：window.SITE_DATA = { generated_at, industries, latest, signals, stats }
  */
 window.SITE_DATA = {
-  "generated_at": "2026-06-22T17:42:48+08:00",
+  "generated_at": "2026-12-28T15:43:29+08:00",
   "stats": {
     "total_cases": 24,
     "industries_covered": 8,
-    "last_update": "2026-06-22",
-    "total_signals": 0
+    "last_update": "2026-12-28",
+    "total_signals": 5
   },
   "industries": [
     {
@@ -70,221 +70,272 @@ window.SITE_DATA = {
   ],
   "latest": [
     {
-      "title": "36氪首发 | 联想之星险峰联合领投，AI算力中心感知与效能管理方案商完成天使轮融资",
-      "url": "https://36kr.com/p/3863885024973832?f=rss",
-      "industry": "制造",
-      "summary": "芯感通完成数千万元天使轮融资，联想之星与险峰联合领投。公司聚焦AI算力基础设施中的电流与空间磁场感知领域，针对高密度、大电流场景下传统霍尔传感器噪声高、温漂大等痛点，提供精细化电源管理方案，本轮融资将用于芯片研发迭代与市场拓展。",
-      "source": "36氪",
-      "date": "2026-06-22",
-      "fingerprint": "5caf696af472cf9c"
-    },
-    {
-      "title": "xAI发布Grok Skills并更新用于工具调用的Responses API",
-      "url": "https://www.infoq.cn/article/hmME4JhKTJUYJy9DNEJ2?utm_source=rss&utm_medium=article",
+      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
       "industry": "未分类",
-      "summary": "xAI发布Grok Skills功能，允许用户自定义AI助手能力，并更新Responses API以支持更灵活的工具调用功能。这是Grok大模型平台的开发者能力扩展。",
+      "summary": "亚马逊云科技推出Assurance服务，可跨AWS账户并结合AI智能体自动生成审计证据，用于云环境合规与安全治理。",
       "source": "InfoQ 中文",
-      "date": "2026-06-22",
-      "fingerprint": "b2ac526f8e20010d"
+      "date": "2026-12-28",
+      "fingerprint": "a2fe2530b2d1b813"
     },
     {
-      "title": "优步通过实时信号与Listwise排序改进餐厅推荐",
-      "url": "https://www.infoq.cn/article/yz1xWttyNqlIdBbF7GOR?utm_source=rss&utm_medium=article",
-      "industry": "文娱",
-      "summary": "Uber 分享其如何利用实时用户信号（如位置、浏览历史）与 Listwise 排序学习方法改进餐厅推荐系统，提升推荐相关性",
-      "source": "InfoQ 中文",
-      "date": "2026-06-22",
-      "fingerprint": "176d44edaab45736"
-    },
-    {
-      "title": "从“机审+人审”到“AI-Native”：大模型与 Agent 驱动内容风控智能化升级｜AICon上海",
-      "url": "https://www.infoq.cn/article/qTF6xLMZmM5vJe0L9twb?utm_source=rss&utm_medium=article",
-      "industry": "文娱",
-      "summary": "探讨互联网平台内容风控从传统「机审+人审」模式向「AI-Native」架构演进，分享大模型与Agent技术如何赋能内容审核的智能化升级，涉及具体技术路径和实践经验。",
-      "source": "InfoQ 中文",
-      "date": "2026-06-22",
-      "fingerprint": "4137614df4989cb6"
-    },
-    {
-      "title": "从Replika到HereAfter：海外数字永生产品已跑通三条路径，国内机会在哪？",
-      "url": "https://www.woshipm.com/ai/6417927.html",
-      "industry": "文娱",
-      "summary": "文章系统梳理了海外AI数字永生产品的发展现状，总结出三条商业化路径，并深入探讨技术实现、身份同一性及伦理挑战等核心问题，为理解AI在情感陪伴领域落地提供参考。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "caa5fb119f25c5a0"
-    },
-    {
-      "title": "B端AI上线后没人用，问题可能不在模型",
-      "url": "https://www.woshipm.com/ai/6413943.html",
-      "industry": "制造",
-      "summary": "文章剖析B端AI产品上线后用户不愿使用的核心原因，指出问题往往不在模型能力，而是AI未能降低用户完成工作的总成本。具体分析数据来源透明化、结果可编辑性、风险分级机制等九大痛点，探讨如何让AI真正融入业务流程而非沦为摆设。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "9037bed520234be0"
-    },
-    {
-      "title": "七家诊所找了三个月，没找到「变美」的标签-深度学习和监督学习，各自能做什么",
-      "url": "https://www.woshipm.com/ai/6417848.html",
-      "industry": "医疗",
-      "summary": "文章以成都某医美连锁客户寻找AI解决方案的真实需求为切入点，分析深度学习在皮肤检测（图像识别）上的成熟应用，与监督学习在治疗方案推荐（效果标签难以定义）上的困境，探讨AI在医美行业的实际价值边界与落地局限。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "4458979ca203c771"
-    },
-    {
-      "title": "保利威直播官方Skill支持WorkBuddy调用，对话式运营管理企业直播",
-      "url": "https://www.woshipm.com/ai/6418019.html",
-      "industry": "文娱",
-      "summary": "保利威官方Skill上线WorkBuddy生态，用户可通过自然语言对话完成直播创建、频道配置、权限管理、商品上架、营销表单创建、数据统计等操作，实现从传统系统操作到对话执行的体验升级。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "a59c19f5f730aa61"
-    },
-    {
-      "title": "数据产品的 AI 实践1：在不确定中寻找确定",
-      "url": "https://www.woshipm.com/share/6417948.html",
-      "industry": "制造",
-      "summary": "文章探讨AI编程工具（如Claude）在数据部门的应用实践。作者指出当前数据仓库仍采用传统手写代码方式，通过对比前端80%的AI代码覆盖率，验证了AI生成SQL指标的可行性，同时揭示了元数据管理不完善等数据治理问题，说明AI应用正在倒逼企业数据基建升级。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "ffa5d67e0b09ecfd"
-    },
-    {
-      "title": "AI 助手分裂成两个物种，腾讯的Marvis 押对了",
-      "url": "https://www.woshipm.com/ai/6417924.html",
-      "industry": "文娱",
-      "summary": "文章深度体验腾讯AI工具Marvis，该产品突破传统对话框交互模式，可直接操控操作系统完成文件管理、软件安装等复杂任务。揭示AI竞争焦点正从「智商」转向「动手能力」，背后有微软、英特尔等技术加持，是下一代AI助手的重要探索。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "a0c76e2cd973692a"
-    },
-    {
-      "title": "微信开放A2A，交互的背后藏着设计师都在关注的未来趋势",
-      "url": "https://www.woshipm.com/ai/6415783.html",
-      "industry": "文娱",
-      "summary": "微信与手机厂商合作开放A2A（Agent-to-Agent）智能体互联能力，让手机AI语音助手可直接调用微信核心功能（发消息、打视频等），实现从\"点按\"到\"对话\"的交互方式转变，这是AI Agent在社交场景落地的具体案例。",
-      "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "d8c9e0d133586e44"
-    },
-    {
-      "title": "信任阶梯：如何让用户敢把任务交给 Agent",
-      "url": "https://www.woshipm.com/ai/6415576.html",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
       "industry": "未分类",
-      "summary": "探讨AI Agent产品中用户信任建立的难题，提出信任校准、阶梯授权与边界感知三大机制，通过GitLab等案例揭示过度自动化与信任不足的双重陷阱，给出可复用的自主权分级框架，为Agent产品设计提供参考。",
+      "summary": "OpenAI 在内部使用智能体辅助软件工程，曾一次删除约3万行代码，但对部分关键工作仍坚持人工掌控。",
+      "source": "InfoQ 中文",
+      "date": "2026-12-28",
+      "fingerprint": "22ecb54984d73a25"
+    },
+    {
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "industry": "未分类",
+      "summary": "Cloudsmith 推出 AI 技能注册表，集中管理智能体技能，支持技能发现、版本控制与治理。",
+      "source": "InfoQ 中文",
+      "date": "2026-12-28",
+      "fingerprint": "1825b7d8f09eeab7"
+    },
+    {
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "industry": "零售",
+      "summary": "AI Agent 使用 MCP 查询订单时，服务器默认返回完整客户档案，可能扩大数据暴露范围，带来隐私泄露风险。",
+      "source": "InfoQ 中文",
+      "date": "2026-12-28",
+      "fingerprint": "806a1db3f889d529"
+    },
+    {
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "industry": "零售",
+      "summary": "介绍快手电商导购复杂业务 Agent 的 Harness Loop 实践，涵盖 Agent 在真实电商业务中的持续迭代与能力进化机制。",
+      "source": "InfoQ 中文",
+      "date": "2026-12-28",
+      "fingerprint": "6b963926b864d43f"
+    },
+    {
+      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
+      "industry": "零售",
+      "summary": "亚马逊AI购物助手Quick每日服务约37万名用户，通过商品问答与对比等功能改善购物决策体验并提升购买效率。",
+      "source": "InfoQ 中文",
+      "date": "2026-12-28",
+      "fingerprint": "b0b6e8aa2e08e092"
+    },
+    {
+      "title": "拓竹的生意不止卖打印机：从Vibe Coding到Vibe Printing，AI开始替人设计实物",
+      "url": "https://www.woshipm.com/ai/6518237.html",
+      "industry": "制造",
+      "summary": "软件工程师Andrew Imm借助AI生成设计并使用拓竹3D打印机制作数十件日用品，展示Vibe Coding延伸至Vibe Printing的制造流程。",
       "source": "人人都是产品经理",
-      "date": "2026-06-22",
-      "fingerprint": "6595927e08d39aca"
+      "date": "2026-12-28",
+      "fingerprint": "1b716173567e9d5c"
     },
     {
-      "title": "阿里发布视频生成模型HappyHorse 1.1：五大维度全面升级",
-      "url": "https://www.leiphone.com/category/industrynews/dDawO7xmw3NKpAb9.html",
+      "title": "后期门槛塌了！Opus 5.6在Flova Koda里当剪辑师",
+      "url": "https://www.woshipm.com/ai/6518235.html",
       "industry": "文娱",
-      "summary": "阿里巴巴于6月22日发布视频生成模型HappyHorse 1.1，较1.0版本在动态表现力、主体一致性、指令遵循、视觉质感和音频能力五大维度进行系统性升级，针对动作迟缓、节奏不足等问题进行了优化，提升了运动建模与时序一致性能力。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "2cf0604082856794"
+      "summary": "创作者将Claude Opus 5.6接入Flova Koda，用大模型辅助生成影视飓风“100台iPhone”式视频特效，降低后期制作门槛。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "71e9f39ba40910e1"
     },
     {
-      "title": "AI黑客越来越凶？奇安信推出AI时代的全栈式产品矩阵",
-      "url": "https://www.leiphone.com/category/industrynews/Qf46ogEyAl3ohR5s.html",
-      "industry": "政务",
-      "summary": "奇安信发布AI时代全栈式安全产品矩阵，回应黑客用AI批量攻击新威胁。首发「威胁分析数字专家」以「对话即研判」为核心，覆盖IOC研判、样本归因、APT分析等场景。董事长齐向东指出AI武器化风险扩散，政企需建设「三位一体」内生安全纵深防御体系。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "fd5a381f8742444d"
+      "title": "送过外卖的深圳00后，靠一副60美元的 AI 眼镜，在美国一年卖出5000万",
+      "url": "https://www.woshipm.com/chuangye/6518229.html",
+      "industry": "零售",
+      "summary": "深圳团队推出售价60美元的LUSBY AI眼镜，通过TikTok美国市场及施工场景第一人称视频实现传播，约一年销售额达5000万元人民币。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "e1e522b135c54304"
     },
     {
-      "title": "Robotaxi匍匐前进十年：烧掉千亿后，终于要赚钱了？",
-      "url": "https://www.leiphone.com/category/transportation/pb4PRACFvXFd32lY.html",
-      "industry": "物流",
-      "summary": "文章回顾Robotaxi十年发展历程，从2021年前资本热潮到2024年行业寒冬，再到2025年回暖。小马智行宣布广深单城盈利并计划2030年车队扩至10万辆；哈啰、Momenta等新玩家入局；国内市场Robotaxi融资超57亿元。文章同时呈现了行业对L4级自动驾驶商业模式的争议与反思。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "8936413b1ac2d6d6"
+      "title": "盘点2026年关停的10大AI产品，其中一个把家底全交给了WorkBuddy！",
+      "url": "https://www.woshipm.com/ai/6518225.html",
+      "industry": "未分类",
+      "summary": "盘点2025年以来关停、合并或改名的10款热门AI产品，分析其商业表现、退出方式及失败原因。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "7f362fb1bf071abc"
     },
     {
-      "title": "LiblibAI 母公司完成近 3 亿美元融资：AI 应用层开始进入「收入说话」的阶段",
-      "url": "https://www.leiphone.com/category/ai/M6tymyAI0col1cpj.html",
+      "title": "workbuddy如何使用chatcut完成AI全自动视频剪辑",
+      "url": "https://www.woshipm.com/ai/6518219.html",
       "industry": "文娱",
-      "summary": "AI 图像生成平台 LiblibAI 母公司完成近 3 亿美元融资，由天使投资者王小川参与。本轮融资显示 AI 应用层正从单纯技术竞争转向商业化验证阶段，平台收入能力成为核心评估指标。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "a8999add854add86"
+      "summary": "WorkBuddy 通过 MCP 调度 ChatCut，自动完成字幕、转场和动效等视频剪辑任务，并保留人工微调空间。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "54325a5d32f8368d"
     },
     {
-      "title": "Claude Code 修了几个小 bug，却揭开了 Agent 落地的大麻烦",
-      "url": "https://www.leiphone.com/category/ai/Fkjtf266Ai0l43XB.html",
-      "industry": "文娱",
-      "summary": "文章以 Anthropic 的 Claude Code 在修复 bug 过程中的发现为切入点，深入剖析 AI Agent 在实际软件开发和代码维护场景中面临的技术挑战，包括上下文管理、任务分解、多步骤推理等方面的局限性，为 AI 编程工具的工程落地提供有价值的实践洞察。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "a7d1e24f8cdff36f"
-    },
-    {
-      "title": "AI 太烧钱！微软选择「倒戈」DeepSeek",
-      "url": "https://www.leiphone.com/category/ai/66F6EZoPUvuBgKtF.html",
-      "industry": "制造",
-      "summary": "据报道微软在AI成本压力下选择采用DeepSeek开源模型，反映大厂在AI落地中对成本控制的考量，透露AI行业从盲目追求大模型向务实应用转型的信号。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "a9e65e928f84734f"
-    },
-    {
-      "title": "从代码到产线：恩和发布 BPL 协议语言，定义生物制造的“工业级编译器”",
-      "url": "https://www.leiphone.com/category/industrynews/YWWglepflccEwGzS.html",
-      "industry": "制造",
-      "summary": "恩和科技在 bioRxiv 发布 BPL（Biology Protocol Language）及其生成管线 BPL-COGEN，首次为生物实验协议建立形式化语言体系，旨在打通 Physical AI 进入物理世界的标准接口，为生物制造提供类似编译器的标准化工具。",
-      "source": "雷锋网",
-      "date": "2026-06-22",
-      "fingerprint": "3647645fa90a7161"
-    },
-    {
-      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
-      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
-      "industry": "制造",
-      "summary": "三星电子在全球范围内部署ChatGPT Enterprise和Codex，成为OpenAI最大规模的企业级AI部署之一。该部署面向三星全球员工，旨在提升工作效率和生产力，标志着AI工具在大型制造企业中的规模化应用落地。",
-      "source": "OpenAI Blog",
-      "date": "2026-06-22",
-      "fingerprint": "8f1f766367d241a6"
-    },
-    {
-      "title": "How Preply combines AI and human tutors to personalize learning",
-      "url": "https://openai.com/index/preply",
+      "title": "2027 年全球在线教育产品拆解之Brainly：从拍照解题到 AI 个性化辅导（1）",
+      "url": "https://www.woshipm.com/evaluating/6515804.html",
       "industry": "教育",
-      "summary": "Preply 语言学习平台集成 OpenAI 技术，推出 AI 生成课程摘要功能，为学习者提供个性化反馈和语言练习，实现 AI 与人类导师协同教学的场景化应用",
-      "source": "OpenAI Blog",
-      "date": "2026-06-22",
-      "fingerprint": "fbf669447adfc7ad"
+      "summary": "Brainly将学生拍照搜题延伸至AI讲解、学习资料、备考和真人辅导，重点分析AI如何围绕具体题目形成持续理解与练习闭环。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "6843ff191dcd0d25"
     },
     {
-      "title": "BBVA puts AI at the core of banking with OpenAI",
-      "url": "https://openai.com/index/bbva",
-      "industry": "金融",
-      "summary": "BBVA将ChatGPT Enterprise规模化部署至全球10万名员工，与OpenAI深度合作加速AI驱动的银行业务转型，成为金融业企业级AI应用的标杆案例。",
-      "source": "OpenAI Blog",
-      "date": "2026-06-22",
-      "fingerprint": "af53dae657373ea0"
+      "title": "红杉、蚂蚁、美团押注物原科技，清华特奖得主把工业仿真提速至千倍级",
+      "url": "https://www.woshipm.com/share/6518122.html",
+      "industry": "制造",
+      "summary": "物原科技发布物理基础模型TensorAxiom，将汽车气流、芯片温升和机械形变等工业仿真提速千倍级，并完成自动优化闭环。",
+      "source": "人人都是产品经理",
+      "date": "2026-12-28",
+      "fingerprint": "aa638c77b765fc15"
     },
     {
-      "title": "How an astrophysicist uses Codex to help simulate black holes",
-      "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
-      "industry": "文娱",
-      "summary": "OpenAI 发布天体物理学家 Chi-kwan Chan 使用 Codex AI 编程助手辅助构建黑洞模拟程序的案例，展示 AI 工具在极端物理学研究和爱因斯坦广义相对论验证中的实际应用价值。",
-      "source": "OpenAI Blog",
-      "date": "2026-06-22",
-      "fingerprint": "92149e932fe491d9"
-    },
-    {
-      "title": "OpenAI to acquire Ona",
-      "url": "https://openai.com/index/openai-to-acquire-ona",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "industry": "未分类",
-      "summary": "OpenAI 宣布收购 Ona 公司，旨在通过 Ona 的安全持久云环境技术扩展 Codex 产品能力，使 AI 代理能够在企业工作流中长时间连续运行，提升企业级 AI 应用体验。",
+      "summary": "LiquidAI为LFM3引入DFlash2推测解码器，在笔记本和手机等端侧设备上实现最高4.5倍推理加速。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "36250f916ec2440f"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "industry": "制造",
+      "summary": "利用智能体在NVIDIA Isaac Sim中仿真决策，并将控制结果部署至Jetson Orin Nano，实现从提示词到Microduck机器人动作的端到端控制。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "e341659b8da4142d"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "industry": "未分类",
+      "summary": "该方案通过单个 LoRA 适配器适配 Qwen4 不同推理强度，目标是提升编码智能体在多推理级别下的执行效率。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "6d151ba162f9da50"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "industry": "未分类",
+      "summary": "AllenAI为Molmo 3接入vLLM，新增图像分割和无文本指向能力，展示了多模态模型的产品化部署进展。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "9018fbc6d473eecb"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "industry": "未分类",
+      "summary": "IBM 发布 Granite Switch 4.1.2，通过模型增强与切换机制提升前沿模型的任务处理能力。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "9ec6bb3b34f5f411"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "industry": "制造",
+      "summary": "Multiverse Computing的Ash系统通过仿真学习机器人控制技能，并部署于搭载8GB内存的Jetson设备，实现对真实机器人臂的边缘端控制。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "fbb585569782165d"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "industry": "未分类",
+      "summary": "Diffusers.js 将扩散模型推理能力引入浏览器，支持本地图像、视频与音乐生成，降低多模态 AI 应用部署门槛。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "ce9d97a5c110fa66"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "industry": "未分类",
+      "summary": "Phonon开源三款文本转语音模型，体积仅12至22MB，突出轻量化和低资源部署能力。",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-28",
+      "fingerprint": "e0bd044e33516045"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "industry": "文娱",
+      "summary": "OpenAI展示艺术家如何利用AI创建并优化完全可编辑的动画内容，探索生成式AI在动画制作流程中的落地。",
       "source": "OpenAI Blog",
-      "date": "2026-06-22",
-      "fingerprint": "d2014eb9561d8322"
+      "date": "2026-12-28",
+      "fingerprint": "a30c3b6590f57263"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "industry": "金融",
+      "summary": "ChatGPT金融服务版接入GPT-6.3 Astra，增强金融推理与搜索，扩展金融数据并新增公司筛选工具。",
+      "source": "OpenAI Blog",
+      "date": "2026-12-28",
+      "fingerprint": "01ba3afdbe70d8ec"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "industry": "未分类",
+      "summary": "物理学家利用 GPT-Ada 辅助建立加速宇宙模型，并推进标准模型的实时模拟，相关成果发表于两篇预印本。",
+      "source": "OpenAI Blog",
+      "date": "2026-12-28",
+      "fingerprint": "0188032d76eb3bbd"
     }
   ],
-  "signals": []
+  "signals": [
+    {
+      "title": "仰阿莎温泉小镇 AI 创业招募",
+      "url": "https://www.v2ex.com/t/1268185#reply2",
+      "signal_type": "startup_opportunity",
+      "signal_strength": 3,
+      "summary": "仰阿莎温泉小镇招募有 AI 创业想法的大学生及毕业三年内毕业生，入驻可获免费办公、食宿及温泉体验。",
+      "source": "V2EX 招聘频道（AI 相关）",
+      "date": "2026-12-28",
+      "fingerprint": "762e8f9b06b8788c"
+    },
+    {
+      "title": "[内推]20261228 渣打银行 广州 & 天津 | 78 个在招岗位",
+      "url": "https://www.v2ex.com/t/1268181#reply0",
+      "signal_type": "job_market",
+      "signal_strength": 3,
+      "summary": "渣打银行广州31岗、天津47岗，要求5年以上经验及较高英文水平，支持部分居家办公并提供内推。",
+      "source": "V2EX 招聘频道（AI 相关）",
+      "date": "2026-12-28",
+      "fingerprint": "382f5f9aab700ebd"
+    },
+    {
+      "title": "招聘<远程>Devops 工程师",
+      "url": "https://www.v2ex.com/t/1268165#reply0",
+      "signal_type": "job_market",
+      "signal_strength": 3,
+      "summary": "招聘远程DevOps工程师，薪资20-40K，需base海外，主要负责K8s、IaC、CI/CD及海外服务器运维管理。",
+      "source": "V2EX 招聘频道（AI 相关）",
+      "date": "2026-12-28",
+      "fingerprint": "702502209e899bc3"
+    },
+    {
+      "title": "对很多行业产生较大影响的真的只是 AI 吗？",
+      "url": "https://www.v2ex.com/t/1267983#reply9",
+      "signal_type": "industry_trend",
+      "signal_strength": 3,
+      "summary": "山东民营工厂正用AI优化生产、审批和流程监管，开始招聘懂业务且会用AI的人才，并探索私有化部署与AI一体机。",
+      "source": "V2EX 招聘频道（AI 相关）",
+      "date": "2026-12-28",
+      "fingerprint": "3da3ec09ee96377c"
+    },
+    {
+      "title": "站在公司的角度，开发什么软件最实用，适配场景更高？",
+      "url": "https://www.v2ex.com/t/1267938#reply15",
+      "signal_type": "startup_opportunity",
+      "signal_strength": 3,
+      "summary": "物流咨询公司拟开发AI项目，利用预测与风控减少运输事故损失，侧面反映国际物流AI风控的潜在应用机会。",
+      "source": "V2EX 招聘频道（AI 相关）",
+      "date": "2026-12-28",
+      "fingerprint": "46f4479c6333961e"
+    }
+  ]
 };

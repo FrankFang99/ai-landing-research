@@ -1,192 +1,232 @@
 [
   {
-    "title": "氪星晚报｜赢创计划全球裁员3200人；台积电28nm较年初减产25%；三星电子向韩国所有员工开放ChatGPT和Codex",
-    "url": "https://36kr.com/p/3864065855706120?f=rss",
-    "reason": "该信息为多条新闻汇总，仅三星电子开放ChatGPT部分涉及AI应用但内容被截断、信息不足，无法判断实质落地情况"
+    "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+    "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
+    "reason": "内容聚焦数据库不停机迁移与数据一致性校验工程实践，未体现 AI/大模型/机器学习的行业落地要素，不符合入库主题标准。"
   },
   {
-    "title": "圆桌论坛：在没人相信之前，乘风破浪的创er | 36氪WAVES2026新浪潮",
-    "url": "https://36kr.com/p/3864054145209602?f=rss",
-    "reason": "这是通用创业圆桌论坛记录，虽有AI公司参与但未聚焦AI落地，无具体应用案例、场景或数据"
+    "title": "AI 时代技术团队独有的人类优势",
+    "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+    "reason": "仅凭标题无法确认包含具体行业、产品或落地案例，且原文摘要无实质信息，不满足可验证的入库标准。"
   },
   {
-    "title": "圆桌讨论：在番禺，我们造了什么？｜36氪WAVES2026新浪潮",
-    "url": "https://36kr.com/p/3864033017549832?f=rss",
-    "reason": "这是一场创投大会的活动报道/会议回顾，缺乏具体的AI落地案例、产品或可验证的项目信息"
+    "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+    "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+    "reason": "仅有产品预览发布标题，缺少功能机制、应用场景及效果数据，无法判断其实际落地价值。"
   },
   {
-    "title": "HORWIN号外品牌创始人兼CEO周维：为进化而生，HORWIN的全球出行愿景 | 36氪WAVES2026新浪潮",
-    "url": "https://36kr.com/p/3864002982286342?f=rss",
-    "reason": "文章核心是电动摩托车品牌HORWIN创始人的愿景演讲，虽在AI创投大会上，但缺少具体AI落地案例和应用细节，更像企业宣传专访"
+    "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+    "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+    "reason": "标题聚焦通用的系统现代化与智能体可信度方法，未体现具体行业场景、产品主体或可验证的落地数据。"
   },
   {
-    "title": "补齐市场信息差！36氪股市舆情交流群开放，实物抽奖等你来！",
-    "url": "https://36kr.com/p/3863967437247751?f=rss",
-    "reason": "营销推广类内容，属于社群招募和工具引流，无实质性AI落地案例或行业应用分析"
+    "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+    "url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article",
+    "reason": "内容聚焦Arm架构下的软件性能优化，未体现AI或大模型在具体行业的应用落地。"
   },
   {
-    "title": "广州市番禺协诚实业有限公司副总经理龙德洋：真正的城市服务，藏在分分秒秒的坚守里",
-    "url": "https://36kr.com/p/3863849524859911?f=rss",
-    "reason": "文章虽来源36氪且有具体公司和人名，但内容实质是城市服务公司管理者的经验分享，未涉及AI、大模型或机器学习技术的落地应用"
+    "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+    "url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article",
+    "reason": "内容聚焦浙大 JEPA 博士项目的研究成果及证据争议，缺乏明确的行业应用与产品落地信息。"
   },
   {
-    "title": "36氪首发 | 核心团队曾攻关国家重点大飞机装配，航空航天智能装备商完成数千万元融资",
-    "url": "https://36kr.com/p/3863883390194692?f=rss",
-    "reason": "该公司是航空航天自动化装备制造商，虽涉及智能装配但核心是自动化机械设备和机器人，未明确涉及AI/大模型/机器学习技术的具体应用场景，不属于AI行业落地范畴。"
+    "title": "终极剧透！2026 龙蜥操作系统大会全议程硬核来袭",
+    "url": "https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f?utm_source=rss&utm_medium=article",
+    "reason": "仅公布操作系统大会议程，缺乏明确的 AI 行业应用、产品案例及可验证的落地信息。"
   },
   {
-    "title": "海川资本创始合伙人曹抒阳：新地缘格局下，中国能源电力产业的星辰大海：算力基建、能源自主、新本土化浪潮 | 36氪WAVES2026新浪潮",
-    "url": "https://36kr.com/p/3863840829576192?f=rss",
-    "reason": "原文摘要仅包含大会背景介绍和演讲者身份信息，未提供能源电力产业与AI/算力相关的具体分析内容、案例或数据，无法判断实质性价值"
+    "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+    "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+    "reason": "内容聚焦 OpenAI 内部智能体的趣味实验与“失控”事件，不属于 AI 在具体行业的应用案例或落地解决方案，且摘要缺少可验证的场景与数据。"
   },
   {
-    "title": "淘宝闪购上线新业务\"家宴\"，联合米其林高星餐厅｜独家",
-    "url": "https://36kr.com/p/3863831007941638?f=rss",
-    "reason": "LLM 调用失败: Expecting ',' delimiter: line 3 column 28 (char 48)"
+    "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+    "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+    "reason": "信息仅涉及通用大模型开源及性能优化，未体现其在具体行业中的应用或落地场景。"
   },
   {
-    "title": "金融监管总局联合中国人民银行、中国证监会召开金融消费者和投资者保护监管联络员会议",
-    "url": "https://36kr.com/newsflashes/3864126988145666?f=rss",
-    "reason": "该信息为金融监管政策会议新闻，仅涉及金融消费者保护制度规划与监管协调，未涉及AI、大模型或机器学习技术的具体应用落地"
+    "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+    "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+    "reason": "仅有标题且无正文摘要，无法确认是否包含具体行业场景、产品落地数据及可验证的实践内容。"
   },
   {
-    "title": "中国银行：自6月24日收盘清算时起，黄金延期合约保证金比例乘数由666%调整为800%",
-    "url": "https://36kr.com/newsflashes/3864126176875529?f=rss",
-    "reason": "这是银行贵金属保证金比例的常规业务调整公告，与AI/大模型/机器学习应用无关"
+    "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+    "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+    "reason": "该内容介绍用于终端图形化应用开发的 React 工具包，不属于 AI 或大模型在具体行业的应用落地。"
   },
   {
-    "title": "四川能源新型能源集团增资至约48.4亿",
-    "url": "https://36kr.com/newsflashes/3864120698622984?f=rss",
-    "reason": "该信息为企业工商变更及增资动态，与AI/大模型/机器学习应用落地无关"
+    "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+    "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+    "reason": "内容聚焦 GitHub 的跨设备 AI 代理会话技术协议，属于通用开发基础设施，未体现具体行业应用或落地成效。"
   },
   {
-    "title": "上海亚虹：终止筹划控制权变更事项，股票将于23日复牌",
-    "url": "https://36kr.com/newsflashes/3864117497074690?f=rss",
-    "reason": "该信息为上市公司控制权变更终止公告，与AI行业落地无关，属于普通财经公告"
+    "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+    "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+    "reason": "标题仅泛谈 AI 按结果交付对收费、岗位和组织的影响，缺少具体行业场景、企业案例、产品数据及落地验证信息。"
   },
   {
-    "title": "中望软件：近日收到政府补助款项共计918.5万元",
-    "url": "https://36kr.com/newsflashes/3864113130607616?f=rss",
-    "reason": "该信息仅为中望软件收到政府补助的财务公告，未涉及AI、大模型或机器学习相关应用内容"
+    "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+    "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+    "reason": "标题偏向产品发布与预订宣传，摘要无实质技术方案、落地场景或验证数据，无法判断其实际应用价值。"
   },
   {
-    "title": "浙江国存盘活股权投资基金登记成立，出资额60亿",
-    "url": "https://36kr.com/newsflashes/3864108371399682?f=rss",
-    "reason": "该信息仅为普通股权投资基金成立公告，不涉及AI/大模型/机器学习技术应用，与AI行业落地无关"
+    "title": "从价格歧视到行为激励—重新理解会员经营的底层逻辑",
+    "url": "https://www.woshipm.com/operate/6516345.html",
+    "reason": "文章主要讨论会员体系与价格歧视的经营逻辑，虽提及“大数据杀熟”，但未包含明确的 AI 技术、产品或行业落地案例。"
   },
   {
-    "title": "通威股份：拟以50.6亿元对通威太阳能科技有限公司进行增资",
-    "url": "https://36kr.com/newsflashes/3864105917781255?f=rss",
-    "reason": "该信息为太阳能光伏企业通威股份的资本增资公告，与AI/大模型/机器学习应用无关"
+    "title": "DeepSeek，又霸榜了！",
+    "url": "https://www.woshipm.com/ai/6518348.html",
+    "reason": "文章仅讨论DeepSeek在OpenRouter的调用份额与商业模式，未呈现其在具体行业的应用案例或落地解决方案，且标题和表述带有较强营销化倾向。"
   },
   {
-    "title": "宜宾市高新投资集团增资至36.7亿，增幅约17%",
-    "url": "https://36kr.com/newsflashes/3864101421405190?f=rss",
-    "reason": "该信息仅涉及地方国有投资集团的工商注册资本变更，与AI/大模型/机器学习行业落地完全无关"
+    "title": "Anthropic的知识垄断与“焚书”，到底坑了谁？",
+    "url": "https://www.woshipm.com/ai/6518283.html",
+    "reason": "文章主要是对Anthropic版权争议与知识垄断的观点评论，缺乏具体行业应用案例、落地产品或可验证数据。"
   },
   {
-    "title": "长久物流：拟以5000万元—1亿元回购公司股份",
-    "url": "https://36kr.com/newsflashes/3864100345287684?f=rss",
-    "reason": "该信息为上市公司股份回购公告，与AI/大模型落地无关"
+    "title": "从 0 到 1 的 Orca 保姆级教程（AI神器）",
+    "url": "https://www.woshipm.com/ai/6514045.html",
+    "reason": "内容主要是通用 AI Agent 工具 Orca 的个人使用教程，未体现具体行业场景、落地案例或可验证成效。"
   },
   {
-    "title": "翰宇药业：全资子公司利那洛肽化学原料药获得上市申请批准",
-    "url": "https://36kr.com/newsflashes/3864098117735432?f=rss",
-    "reason": "这是医药企业利那洛肽原料药的药品审批公告，属于传统制药行业新闻，与AI/大模型/机器学习应用完全无关。"
+    "title": "WorkBuddy迎来大版本升级，这八个新功能很贴心",
+    "url": "https://www.woshipm.com/ai/6518239.html",
+    "reason": "内容仅为通用效率工具 WorkBuddy 的版本功能介绍，缺乏具体行业应用场景、效果数据或可验证的落地案例。"
   },
   {
-    "title": "吴恩达戳破AI幻象：炒作过头了，未来公司是10人小队＋Agent重做数据架构",
-    "url": "https://www.infoq.cn/article/9ubrcrTRdxROBUo5igpy?utm_source=rss&utm_medium=article",
-    "reason": "文章为吴恩达对AI行业趋势的泛化观点讨论，缺乏具体行业、具体公司或具体落地数据支撑，属于一般性行业观察而非可验证的落地案例"
+    "title": "微软 CEO 年终长文：给活在当下的人，一个 AI 黄金时代",
+    "url": "https://www.woshipm.com/it/6518231.html",
+    "reason": "内容主要是微软 CEO 对 AI 发展及社会影响的观点表达，缺少具体行业应用、产品落地与可验证成效数据。"
   },
   {
-    "title": "Discord以自动化重构数据库运维，以管理超大规模的ScyllaDB",
-    "url": "https://www.infoq.cn/article/hsg1FAk30lT5KVpIpDf1?utm_source=rss&utm_medium=article",
-    "reason": "该内容涉及数据库运维自动化实践，但与AI/大模型/机器学习领域无关，不符合入库主题要求"
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "reason": "内容聚焦大模型评测生态与工具生态，属于通用平台研究，未体现特定行业的应用场景或落地案例。"
   },
   {
-    "title": "让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理",
-    "url": "https://www.infoq.cn/article/qAbbFlvzvDM2OZD9ulkE?utm_source=rss&utm_medium=article",
-    "reason": "文章主题为通用软件工程实践(Feature Flag管理)，非特定行业的AI落地案例，缺乏具体公司/产品/场景/数据信息"
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "reason": "内容聚焦多智能体自蒸馏训练方法，缺少具体行业场景、企业应用及落地成效数据，落地信号不足。"
   },
   {
-    "title": "传统数据架构，还够用吗？",
-    "url": "https://www.infoq.cn/video/LwxokkXxwsf5YECuhzi9?utm_source=rss&utm_medium=article",
-    "reason": "标题仅涉及一般性数据架构话题，无 AI/大模型落地内容，且缺乏具体公司、产品或场景信息，无法判断是否与 AI 行业落地相关"
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "reason": "标题与链接仅指向Hugging Face安全主题系列，缺少正文摘要及具体行业应用、产品或可验证数据，无法判断其落地价值。"
   },
   {
-    "title": "内核级的真相：为什么eBPF正在取代基于用户空间的Agent成为安全可观测性的首选",
-    "url": "https://www.infoq.cn/article/spibFV8QPwbvac8LAluZ?utm_source=rss&utm_medium=article",
-    "reason": "主题是 Linux 内核技术 eBPF 在安全可观测性领域的应用，不涉及 AI/大模型/机器学习技术"
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "reason": "属于通用机器学习工具库版本发布，未体现 AI 在特定行业中的应用案例或落地场景"
   },
   {
-    "title": "复旦大学教授邱锡鹏确认出席AICon上海站，分享MOSS 多模态模型的创新与实践",
-    "url": "https://www.infoq.cn/article/Lp2yijsaRsNZNzlgCRCx?utm_source=rss&utm_medium=article",
-    "reason": "这是一篇AICon技术大会的嘉宾预告/活动通知，非具体AI项目落地案例，缺少落地场景、数据和效果等实质内容"
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "reason": "内容聚焦表格基础模型的技术研究与领域适配方法，缺乏具体行业应用场景及公开落地数据，落地信号不足。"
   },
   {
-    "title": "项目型产品经理做现场调研，到底应该调什么？",
-    "url": "https://www.woshipm.com/zhichang/6417979.html",
-    "reason": "文章主题是产品经理工作方法论（如何做现场调研），与AI/大模型/机器学习行业落地完全无关"
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "reason": "内容聚焦多智能体行为机制与对齐控制研究，不涉及具体行业的应用案例、产品落地或可量化业务成果。"
   },
   {
-    "title": "【数据】一个证件号对应多个姓名？人员数据校验方案解决数据冲突",
-    "url": "https://www.woshipm.com/share/6417166.html",
-    "reason": "文章讨论的是传统数据校验和主数据治理方案，未涉及AI/大模型/机器学习技术应用"
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "reason": "内容聚焦OpenAI内部模型训练的安全评估方法，缺少具体行业应用场景及落地成效，不符合入库标准。"
   },
   {
-    "title": "深入理解 Claude Code：从 CLAUDE.md 到 Hooks、Skills、Subagents..",
-    "url": "https://www.woshipm.com/ai/6417982.html",
-    "reason": "文章是关于 Claude Code 工具功能的工程化教程解析，未涉及 AI 在特定行业的应用案例或解决方案"
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "reason": "主要为办公室开设及本地招聘公告，虽提及库存管理和财务文件审核场景，但缺少具体企业、产品及实施数据，无法构成可验证的落地案例。"
   },
   {
-    "title": "到底是谁还在玩自然流…",
-    "url": "https://www.woshipm.com/share/6417960.html",
-    "reason": "内容为小红书平台流量运营策略分析，与AI/大模型/机器学习应用完全无关，属于互联网营销类文章"
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "reason": "仅介绍OpenAI Voyager计划及笼统用途，缺乏具体行业、应用场景、实施案例或可验证的落地数据。"
   },
   {
-    "title": "做个能赚钱的个人IP？先想清楚这4件事！",
-    "url": "https://www.woshipm.com/share/6417959.html",
-    "reason": "文章主题是自媒体运营和个人IP打造，未涉及AI/大模型/机器学习应用，与AI行业落地无关"
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "reason": "内容聚焦AI代理参与科研实验时的人工监督评估，虽涉及Codex但缺乏具体行业应用或落地案例。"
   },
   {
-    "title": "Vol.22 SaaS产品架构设计之合同管理",
-    "url": "https://www.woshipm.com/share/6417903.html",
-    "reason": "文章主题是SaaS产品经理通用的合同管理模块设计方法，未涉及AI/大模型/机器学习的具体应用或落地案例"
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "reason": "属于通用大模型产品发布，未体现具体行业的应用场景、客户案例或落地数据。"
   },
   {
-    "title": "从神经元到注意力：人工智能的80年暗涌（上篇）",
-    "url": "https://www.woshipm.com/ai/6417854.html",
-    "reason": "文章为AI技术发展史综述，缺乏具体行业应用、落地案例和可验证数据"
+    "title": "假如明天就要失业，接下来有什么打算？",
+    "url": "https://www.v2ex.com/t/1268033#reply87",
+    "reason": "[signal] 仅为个人对裁员和 AI 冲击的主观焦虑讨论，未提供岗位需求、行业变化或可验证的创业机会数据。"
   },
   {
-    "title": "拼多多常态化生态治理见实效：半年出台70余项举措 图书治理关店4000多家",
-    "url": "https://www.leiphone.com/category/industrynews/6piq1fYo2SlpNR7E.html",
-    "reason": "内容虽涉及平台治理但未涉及AI/大模型技术应用，属于电商平台常规运营报道"
+    "title": "百度外包岗位是否考虑入职？",
+    "url": "https://www.v2ex.com/t/1268093#reply65",
+    "reason": "[signal] 仅为Go开发人员的个人求职个案，未涉及AI产品经理岗位，且无法代表整体招聘趋势。"
   },
   {
-    "title": "ASML向美国保证：中国没任何机会拿到我们最先进EUV光刻机；约5万人将失业！大众宣布大裁员；刘强东：将来不需要快递员，70万兄弟要转行",
-    "url": "https://www.leiphone.com/category/zaobao/CjtmS9BIqn0j7Noy.html",
-    "reason": "内容为多条新闻要点摘要，缺乏AI落地的具体场景、数据或解决方案信息，实质内容不足"
+    "title": "[开发接单] 承接前端兼职、项目外包、整包开发、长期技术合作",
+    "url": "https://www.v2ex.com/t/1268214#reply0",
+    "reason": "[signal] 这是前端开发者的个人接单推广，不涉及具体招聘需求、AI 岗位动向或可验证的创业机会信号。"
   },
   {
-    "title": "New OpenAI Academy courses for the next era of work",
-    "url": "https://openai.com/index/academy-courses-applying-ai-at-work",
-    "reason": "OpenAI自家教育培训产品的发布公告，非第三方行业落地案例，属于营销内容"
+    "title": "赶在 2026 的尾巴,签署了无限期合同.",
+    "url": "https://www.v2ex.com/t/1268041#reply113",
+    "reason": "[signal] 仅是个人签署无限期合同后的简短感受，缺少岗位、薪资、企业及行业等可判断的招聘信号。"
   },
   {
-    "title": "Supporting Europe’s work in ensuring a trustworthy AI ecosystem",
-    "url": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
-    "reason": "该内容是OpenAI关于欧盟AI治理合规的政策声明，缺乏具体行业落地场景、数据和可验证的项目案例，不符合AI项目落地研究知识库的收录要求"
+    "title": "有做过成人用品外卖的大佬吗？ 还能入局吗？",
+    "url": "https://www.v2ex.com/t/1268049#reply30",
+    "reason": "[signal] 内容仅是个人询问成人用品外卖是否值得入局，缺乏经营数据与可验证结论，且与AI求职或创业方向无关。"
   },
   {
-    "title": "Access OpenAI models and Codex through your Oracle cloud commitment",
-    "url": "https://openai.com/index/openai-on-oracle-cloud",
-    "reason": "这是一篇商业合作关系公告，仅有基础功能描述，缺乏具体行业落地案例、数据或实质内容"
+    "title": "其实对开发岗位而言，记考勤没有任何意义",
+    "url": "https://www.v2ex.com/t/1267962#reply64",
+    "reason": "[signal] 内容只是对开发岗位考勤制度的个人看法，未提供招聘需求、薪酬趋势或AI行业相关信号。"
   },
   {
-    "title": "Industrial policy for the Intelligence Age",
-    "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
-    "reason": "文章是OpenAI关于AI时代产业政策的宏观立场声明，缺少具体行业应用、案例或产品落地信息"
+    "title": "AI 时代的暴论：大专生+AI > 985",
+    "url": "https://www.v2ex.com/t/1267806#reply109",
+    "reason": "[signal] 内容仅为标题观点和图片展示，缺乏可验证的岗位、薪资、招聘需求或行业趋势信息，无法形成有效求职或创业信号。"
+  },
+  {
+    "title": "现在的大环境随时失业 如果公司突然裁员 让明天不用来了要怎么保护自己的合法权益",
+    "url": "https://www.v2ex.com/t/1268079#reply5",
+    "reason": "[signal] 内容聚焦通用裁员维权与劳动权益，不涉及 AI 行业招聘需求、岗位画像或创业机会。"
+  },
+  {
+    "title": "《失业了怎么办》《假如软件行业崩塌了该干什么》《大家有没有什么创业点子》",
+    "url": "https://www.v2ex.com/t/1268048#reply13",
+    "reason": "[signal] 内容仅包含泛泛求助和调侃，未提供具体招聘动向、行业信息或可验证的创业机会。"
+  },
+  {
+    "title": "到底怎么争取 2n 和加班费呢",
+    "url": "https://www.v2ex.com/t/1268101#reply6",
+    "reason": "[signal] 内容仅询问如何争取 2N 和加班费，缺乏 AI 岗位、行业趋势或创业机会等实质信息。"
+  },
+  {
+    "title": "秋招 0 offer",
+    "url": "https://www.v2ex.com/t/1268005#reply10",
+    "reason": "[signal] 仅为个人秋招失利经历，虽涉及华为、小米、拼多多等 AI  companies，但缺少具体岗位、招聘规模和薪资等可验证的招聘信号。"
+  },
+  {
+    "title": "问个关于香港专才签证的问题",
+    "url": "https://www.v2ex.com/t/1267995#reply5",
+    "reason": "[signal] 内容聚焦个人香港专才续签、租房及生活开销，未提供AI岗位、招聘需求、薪资趋势或雇主画像等有效求职信号。"
+  },
+  {
+    "title": "当下 AI 机器视觉和 AI 漫剧到底怎么样？是风口吗？",
+    "url": "https://www.v2ex.com/t/1267964#reply5",
+    "reason": "[signal] 内容仅为泛化提问，没有岗位需求、融资进展、市场数据或落地案例等实质信号，无法判断实际机会。"
+  },
+  {
+    "title": "A2H：AI 时代，找工作不用去招聘软件，我和 Agent 做了一个协议，",
+    "url": "https://www.v2ex.com/t/1267973#reply0",
+    "reason": "[signal] 仅描述招聘匹配与沟通痛点并提出 Agent 协议概念，未提供协议机制、实际招聘数据、岗位需求或验证效果，信号较弱。"
+  },
+  {
+    "title": "海外科技团队急招测试（5 HC）| 30K-40K RMB/月 | 正规工签",
+    "url": "https://www.v2ex.com/t/1267867#reply6",
+    "reason": "[signal] 岗位为常规软件测试，未涉及AI、大模型或AI产品能力，且以海外岗位汇总推广为主，与求职方向相关信号弱。"
   }
 ]

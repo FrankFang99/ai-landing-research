@@ -1,1 +1,93 @@
-[]
+[
+  {
+    "title": "仰阿莎温泉小镇 AI 创业招募",
+    "url": "https://www.v2ex.com/t/1268185#reply2",
+    "signal_type_hint": "job_signal",
+    "signal_type": "startup_opportunity",
+    "signal_strength": 3,
+    "summary": "仰阿莎温泉小镇招募有 AI 创业想法的大学生及毕业三年内毕业生，入驻可获免费办公、食宿及温泉体验。",
+    "tags": [
+      "AI创业",
+      "创业孵化",
+      "驻留计划",
+      "大学生创业"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-28",
+    "reason": "提供面向大学生 AI 创业团队的免费驻留支持，但缺少资金、导师、资源对接及商业模式等关键信息，机会信号偏弱。",
+    "fingerprint": "762e8f9b06b8788c"
+  },
+  {
+    "title": "[内推]20261228 渣打银行 广州 & 天津 | 78 个在招岗位",
+    "url": "https://www.v2ex.com/t/1268181#reply0",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "渣打银行广州31岗、天津47岗，要求5年以上经验及较高英文水平，支持部分居家办公并提供内推。",
+    "tags": [
+      "渣打银行",
+      "社招",
+      "广州",
+      "天津",
+      "内推"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-28",
+    "reason": "渣打银行在广州、天津集中开放78个社招岗位，雇主画像和应聘门槛明确，但摘要未展示具体AI或大模型岗位，相关性尚属间接。",
+    "fingerprint": "382f5f9aab700ebd"
+  },
+  {
+    "title": "招聘<远程>Devops 工程师",
+    "url": "https://www.v2ex.com/t/1268165#reply0",
+    "signal_type_hint": "job_signal",
+    "signal_type": "job_market",
+    "signal_strength": 3,
+    "summary": "招聘远程DevOps工程师，薪资20-40K，需base海外，主要负责K8s、IaC、CI/CD及海外服务器运维管理。",
+    "tags": [
+      "远程招聘",
+      "DevOps",
+      "云原生",
+      "海外岗位"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-28",
+    "reason": "岗位提供了薪资、远程办公地点及云原生技术栈等明确招聘信息，可作为AI应用团队工程投入的间接参考，但未明确涉及AI或大模型业务。",
+    "fingerprint": "702502209e899bc3"
+  },
+  {
+    "title": "对很多行业产生较大影响的真的只是 AI 吗？",
+    "url": "https://www.v2ex.com/t/1267983#reply9",
+    "signal_type_hint": "job_signal",
+    "signal_type": "industry_trend",
+    "signal_strength": 3,
+    "summary": "山东民营工厂正用AI优化生产、审批和流程监管，开始招聘懂业务且会用AI的人才，并探索私有化部署与AI一体机。",
+    "tags": [
+      "AI+制造业",
+      "实体经济转型",
+      "AI人才需求",
+      "私有化部署"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-28",
+    "reason": "以传统工厂引入AI并招聘懂业务且会用AI的人才为案例，反映AI正从互联网行业向实体制造渗透，但属于单一主体观察，招聘规模与落地成效未明确。",
+    "fingerprint": "3da3ec09ee96377c"
+  },
+  {
+    "title": "站在公司的角度，开发什么软件最实用，适配场景更高？",
+    "url": "https://www.v2ex.com/t/1267938#reply15",
+    "signal_type_hint": "job_signal",
+    "signal_type": "startup_opportunity",
+    "signal_strength": 3,
+    "summary": "物流咨询公司拟开发AI项目，利用预测与风控减少运输事故损失，侧面反映国际物流AI风控的潜在应用机会。",
+    "tags": [
+      "AI风控",
+      "国际物流",
+      "垂直AI",
+      "风险预测"
+    ],
+    "source": "V2EX 招聘频道（AI 相关）",
+    "date": "2026-12-28",
+    "reason": "揭示了国际物流运输中AI预测与风控管理的垂直场景需求，但仅为企业内部项目设想，尚无客户验证或商业化证据。",
+    "fingerprint": "46f4479c6333961e"
+  }
+]
